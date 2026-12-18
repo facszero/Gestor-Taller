@@ -1,0 +1,298 @@
+{
+"nombre": "ordent",
+"orientacion": 1,
+"papel": 5,
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 7500.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 2500.0,
+"w": 17708.333,
+"h": 1875.0,
+"expr": "\"ORDENES EN TALLER\"",
+"fuente": [
+"Courier New",
+12,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 2395.833
+},
+{
+"tipo": "campo",
+"x": 52500.0,
+"w": 9270.833,
+"h": 1875.0,
+"expr": "DATE()",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 2395.833
+},
+{
+"tipo": "etiqueta",
+"x": 1354.167,
+"w": 61666.667,
+"h": 1666.667,
+"expr": "\"ORDEN        ENTRADA      VEHICULO                                 CLIENTE\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5000.0
+},
+{
+"tipo": "caja",
+"x": 1250.0,
+"w": 73958.333,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 5000.0
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 1875.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 1770.833,
+"w": 6979.167,
+"h": 1770.833,
+"expr": "ADENTRO.CA_NUMERO",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 9583.333,
+"w": 8020.833,
+"h": 1770.833,
+"expr": "ADENTRO.TRFECREC",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 19166.667,
+"w": 9479.167,
+"h": 1770.833,
+"expr": "ADENTRO.TRMAT",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 29166.667,
+"w": 20520.833,
+"h": 1770.833,
+"expr": "ALLTRIM(TBAUTOS.NOM1)+'/'+ALLTRIM(TBAUTOS.NOM2)",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 50416.667,
+"w": 23541.667,
+"h": 1770.833,
+"expr": "ALLTRIM(CLIENTES.CLNOM)+' '+ALLTRIM(CLIENTES.CLAPE)",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 104.16699999999946
+}
+]
+},
+{
+"tipo": "pie_pagina",
+"alto": 5000.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": []
+}
+],
+"variables": []
+}

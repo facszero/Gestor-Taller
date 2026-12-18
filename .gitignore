@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+config.ini
+*.dump
+*.backup
+instalador/datos/
+*.dbf
+*.DBF
+*.cdx
+*.CDX
+*.fpt
+*.FPT

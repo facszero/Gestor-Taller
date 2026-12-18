@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>klave</class>
+ <widget class="QWidget" name="klave">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>316</width><height>138</height></rect></property>
+  <property name="minimumSize"><size><width>316</width><height>138</height></size></property>
+  <property name="maximumSize"><size><width>316</width><height>138</height></size></property>
+  <property name="windowTitle"><string>KLAVE</string></property>
+  <property name="styleSheet"><string>QWidget#klave { background: rgb(255,255,255); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>43</x><y>34</y><width>229</width><height>15</height></rect></property><property name="text"><string>INGRESE LA CLAVE Y DIGITE &lt;enter&gt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QLineEdit" name="yklave"><property name="geometry"><rect><x>104</x><y>59</y><width>80</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,128);background:rgb(0,0,128);border:1px solid gray;</string></property><property name="echoMode"><enum>QLineEdit::Password</enum></property><property name="picture" stdset="0"><string>@K! XXXXXXXXXX</string></property><property name="valid" stdset="0"><string>YKLAVE=ALLTRIM(UPPER(YKLAVE))</string></property><property name="when" stdset="0"><string>yklave=space(10)</string></property><property name="var" stdset="0"><string>yklave</string></property></widget>
+<widget class="QPushButton" name="ww_1"><property name="geometry"><rect><x>107</x><y>78</y><width>76</width><height>22</height></rect></property><property name="text"><string>digite enter</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT digite enter</string></property><property name="valid" stdset="0"><string>KLAVE=YKLAVE</string></property><property name="var" stdset="0"><string>ww</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>19</x><y>23</y><width>271</width><height>94</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(255,255,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

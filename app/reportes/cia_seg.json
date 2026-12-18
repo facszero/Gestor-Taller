@@ -1,0 +1,383 @@
+{
+"nombre": "cia_seg",
+"orientacion": 1,
+"papel": 9,
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 7500.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 2916.667,
+"w": 20833.333,
+"h": 1875.0,
+"expr": "\"COMPAÑIAS DE SEGUROS\"",
+"fuente": [
+"Courier New",
+12,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 1145.833
+},
+{
+"tipo": "caja",
+"x": 2083.333,
+"w": 23958.333,
+"h": 2812.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 729.167
+},
+{
+"tipo": "etiqueta",
+"x": 3229.167,
+"w": 5000.0,
+"h": 1666.667,
+"expr": "\"CODIGO\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5000.0
+},
+{
+"tipo": "etiqueta",
+"x": 14062.5,
+"w": 4166.667,
+"h": 1666.667,
+"expr": "\"ABREV\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5208.333
+},
+{
+"tipo": "etiqueta",
+"x": 30625.0,
+"w": 5000.0,
+"h": 1666.667,
+"expr": "\"NOMBRE\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5416.667
+},
+{
+"tipo": "caja",
+"x": 1875.0,
+"w": 57291.667,
+"h": 2395.833,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 4791.667
+},
+{
+"tipo": "campo",
+"x": 66458.333,
+"w": 4583.333,
+"h": 1875.0,
+"expr": "_pageno",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 416.667
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 2188.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 4166.667,
+"w": 2291.667,
+"h": 1666.667,
+"expr": "Cia_seg.cia_seg",
+"fuente": [
+"ARIAL",
+8,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 11458.333,
+"w": 9270.833,
+"h": 1666.667,
+"expr": "Cia_seg.abrev",
+"fuente": [
+"ARIAL",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 23333.333,
+"w": 35000.0,
+"h": 1666.667,
+"expr": "Cia_seg.cia_nombre",
+"fuente": [
+"ARIAL",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "linea",
+"x": 2604.167,
+"w": 56979.167,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 2083.333999999999
+}
+]
+},
+{
+"tipo": "pie_pagina",
+"alto": 5000.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "linea",
+"x": 2604.167,
+"w": 67395.833,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 1145.333999999999
+},
+{
+"tipo": "campo",
+"x": 2291.667,
+"w": 4583.333,
+"h": 1875.0,
+"expr": "_pageno",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1562.0009999999984
+}
+]
+}
+],
+"variables": []
+}

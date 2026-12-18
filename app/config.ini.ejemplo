@@ -1,0 +1,16 @@
+; Instalado con el instalador: este archivo lo escribe «Configurar GESTOR» en C:\ProgramData\GESTOR\config.ini.
+; Desde el código fuente: copiar como config.ini (en la misma carpeta que main.py) y completar.
+[base]
+; Una sola PC (servidor y programa en la misma máquina):
+dsn = host=localhost port=5432 dbname=gestor user=gestor_app
+;
+; En red local: en cada puesto, el nombre o la IP fija del servidor, por ejemplo:
+; dsn = host=192.168.1.10 port=5432 dbname=gestor user=gestor_app
+;
+; La clave de gestor_app no va en este archivo: va en %APPDATA%\postgresql\pgpass.conf
+; de cada usuario de Windows, con una línea así (ver README, «Red local»):
+;   192.168.1.10:5432:gestor:gestor_app:LA_CLAVE
+
+[apariencia]
+; moderno = estética nueva (mismas posiciones, colores y bordes actuales); clasico = colores originales de FoxPro
+estilo = moderno

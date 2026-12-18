@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>clave</class>
+ <widget class="QWidget" name="clave">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>182</width><height>85</height></rect></property>
+  <property name="minimumSize"><size><width>182</width><height>85</height></size></property>
+  <property name="maximumSize"><size><width>182</width><height>85</height></size></property>
+  <property name="windowTitle"><string>"ACCESO AL SISTEMA"</string></property>
+  <property name="styleSheet"><string>QWidget#clave { background: rgb(192,192,192); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>10</x><y>10</y><width>53</width><height>16</height></rect></property><property name="text"><string>USUARIO</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>11</x><y>29</y><width>43</width><height>16</height></rect></property><property name="text"><string>CLAVE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>9</x><y>9</y><width>53</width><height>16</height></rect></property><property name="text"><string>USUARIO</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>10</x><y>28</y><width>43</width><height>16</height></rect></property><property name="text"><string>CLAVE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLineEdit" name="xusu"><property name="geometry"><rect><x>62</x><y>9</y><width>99</width><height>20</height></rect></property><property name="font"><font><family>Arial</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,128);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! XXXXXXXXXX</string></property><property name="valid" stdset="0"><string>XUSU=ALLTRIM(UPPER(XUSU))
+IF XUSU&lt;&gt;'THENET' 
+   LOCATE FOR USUARIO=XUSU
+   IF !FOUND()
+      WAIT WINDOW 'NO SE ENCUENTRA,DIGITE OTRA VEZ'
+      _CUROBJ=1
+   ENDIF
+else
+   locate for USUARIO='SUPERVISOR'
+ENDIF</string></property><property name="var" stdset="0"><string>M.XUSU</string></property></widget>
+<widget class="QLineEdit" name="xpwd"><property name="geometry"><rect><x>62</x><y>30</y><width>99</width><height>20</height></rect></property><property name="font"><font><family>Arial</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,128);background:rgb(0,0,128);border:1px solid gray;</string></property><property name="echoMode"><enum>QLineEdit::Password</enum></property><property name="picture" stdset="0"><string>@K! XXXXXXXXXX</string></property><property name="valid" stdset="0"><string>XPWD=ALLTRIM(UPPER(XPWD))
+IF (xpwd=alltrim(usuarios.clave) and xusu=alltrim(usuarios.usuario)) OR ;
+   (xpwd='782061' and xusu='THENET')
+    XOK=.T.
+ELSE
+   XOK=.F.
+   wait window 'Clave no corresponde'
+   _curobj=1
+ENDIF</string></property><property name="when" stdset="0"><string>XPWD=SPACE(10)</string></property><property name="var" stdset="0"><string>M.XPWD</string></property></widget>
+<widget class="QPushButton" name="mklave_1"><property name="geometry"><rect><x>32</x><y>53</y><width>50</width><height>28</height></rect></property><property name="icon"><iconset><normaloff>recursos/ok.bmp</normaloff></iconset></property><property name="iconSize"><size><width>46</width><height>24</height></size></property><property name="picture" stdset="0"><string>@*BHT OK.BMP;DELETE.BMP</string></property><property name="var" stdset="0"><string>M.MKLAVE</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>ok.bmp</string></property></widget>
+<widget class="QPushButton" name="mklave_2"><property name="geometry"><rect><x>86</x><y>53</y><width>50</width><height>28</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete.bmp</normaloff></iconset></property><property name="iconSize"><size><width>46</width><height>24</height></size></property><property name="picture" stdset="0"><string>@*BHT OK.BMP;DELETE.BMP</string></property><property name="var" stdset="0"><string>M.MKLAVE</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>delete.bmp</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

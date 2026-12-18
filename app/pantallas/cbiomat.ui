@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cbiomat</class>
+ <widget class="QWidget" name="cbiomat">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>412</width><height>215</height></rect></property>
+  <property name="minimumSize"><size><width>412</width><height>215</height></size></property>
+  <property name="maximumSize"><size><width>412</width><height>215</height></size></property>
+  <property name="windowTitle"><string>CBIOMAT</string></property>
+  <property name="styleSheet"><string>QWidget#cbiomat { background: rgb(0,0,128); }</string></property>
+  <widget class="QFrame" name="caja"><property name="geometry"><rect><x>31</x><y>128</y><width>334</width><height>55</height></rect></property><property name="styleSheet"><string>background:rgb(128,0,0);border:1px solid rgb(255,255,255);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="caja_2"><property name="geometry"><rect><x>31</x><y>71</y><width>334</width><height>55</height></rect></property><property name="styleSheet"><string>background:rgb(128,0,0);border:1px solid rgb(255,255,255);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>77</x><y>22</y><width>256</width><height>17</height></rect></property><property name="text"><string>CONSULTA SOBRE CAMBIOS DE MATRICULA</string></property><property name="font"><font><family>Arial</family><pointsize>9</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>42</x><y>136</y><width>65</width><height>34</height></rect></property><property name="text"><string>MATRICULA
+NUEVA</string></property><property name="font"><font><family>Arial Narrow</family><pointsize>9</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>44</x><y>76</y><width>65</width><height>34</height></rect></property><property name="text"><string>MATRICULA
+VIEJA</string></property><property name="font"><font><family>Arial Narrow</family><pointsize>9</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QFrame" name="caja_3"><property name="geometry"><rect><x>67</x><y>16</y><width>276</width><height>30</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(255,255,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="img"><property name="geometry"><rect><x>1</x><y>1</y><width>49</width><height>50</height></rect></property><property name="pixmap"><pixmap>recursos/imm.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>imm.bmp</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>9</x><y>47</y><width>34</width><height>17</height></rect></property><property name="text"><string>IMM</string></property><property name="font"><font><family>Arial Black</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(192,192,192);</string></property></widget>
+<widget class="QLineEdit" name="xvieja"><property name="geometry"><rect><x>112</x><y>80</y><width>113</width><height>26</height></rect></property><property name="font"><font><family>Arial</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="valid" stdset="0"><string>XVIEJA=UPPER(ALLTRIM(XVIEJA))</string></property><property name="var" stdset="0"><string>XVIEJA</string></property></widget>
+<widget class="QLineEdit" name="xnueva"><property name="geometry"><rect><x>109</x><y>140</y><width>113</width><height>26</height></rect></property><property name="font"><font><family>Arial</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="valid" stdset="0"><string>XNUEVA=UPPER(ALLTRIM(XNUEVA))</string></property><property name="var" stdset="0"><string>XNUEVA</string></property></widget>
+<widget class="QPushButton" name="main1_1"><property name="geometry"><rect><x>256</x><y>79</y><width>94</width><height>28</height></rect></property><property name="icon"><iconset><normaloff>recursos/ab1.bmp</normaloff></iconset></property><property name="iconSize"><size><width>90</width><height>24</height></size></property><property name="picture" stdset="0"><string>@*BHN AB1.BMP</string></property><property name="valid" stdset="0"><string>XNUEVA=SPACE(10)
+SELE 76
+USE F:\CLS MOTORES\DATOS\CBIOMAT SHARED
+LOCATE FOR MAT_VIE=XVIEJA
+IF FOUND()
+   XNUEVA=MAT_NUE
+ELSE
+   WAIT WINDOW 'NO SE ENCONTRO EN LA BASE DE DATOS DE IMM'
+ENDIF
+SELE 76
+USE
+SHOW GETS
+_curobj=1</string></property><property name="var" stdset="0"><string>M.MAIN1</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>ab1.bmp</string></property></widget>
+<widget class="QPushButton" name="main2_1"><property name="geometry"><rect><x>255</x><y>137</y><width>94</width><height>28</height></rect></property><property name="icon"><iconset><normaloff>recursos/ab2.bmp</normaloff></iconset></property><property name="iconSize"><size><width>90</width><height>24</height></size></property><property name="picture" stdset="0"><string>@*BHN AB2.BMP</string></property><property name="valid" stdset="0"><string>XVIEJA=SPACE(10)
+SELE 76
+USE F:\CLS MOTORES\DATOS\CBIOMAT SHARED
+LOCATE FOR MAT_nue=Xnueva
+IF FOUND()
+   Xvieja=MAT_vie
+ELSE
+   WAIT WINDOW 'NO SE ENCONTRO EN LA BASE DE DATOS DE IMM'
+ENDIF
+SELE 76
+USE
+SHOW GETS
+_curobj=2</string></property><property name="var" stdset="0"><string>M.MAIN2</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>ab2.bmp</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>305</x><y>188</y><width>79</width><height>18</height></rect></property><property name="text"><string>SALIDA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SALIDA</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="mainv_1"><property name="geometry"><rect><x>229</x><y>79</y><width>25</width><height>26</height></rect></property><property name="text"><string>...</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN ...</string></property><property name="valid" stdset="0"><string>do f_matvie</string></property><property name="var" stdset="0"><string>M.MAINV</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="mainn_1"><property name="geometry"><rect><x>227</x><y>138</y><width>25</width><height>26</height></rect></property><property name="text"><string>...</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN ...</string></property><property name="valid" stdset="0"><string>do f_matnue</string></property><property name="var" stdset="0"><string>M.MAINN</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

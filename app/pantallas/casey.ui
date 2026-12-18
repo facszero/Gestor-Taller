@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>casey</class>
+ <widget class="QWidget" name="casey">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>557</width><height>343</height></rect></property>
+  <property name="minimumSize"><size><width>557</width><height>343</height></size></property>
+  <property name="maximumSize"><size><width>557</width><height>343</height></size></property>
+  <property name="windowTitle"><string>CLS MOTORES</string></property>
+  <property name="styleSheet"><string>QWidget#cls motores { background: rgb(0,0,128); }</string></property>
+  <widget class="QLabel" name="img"><property name="geometry"><rect><x>322</x><y>243</y><width>232</width><height>93</height></rect></property><property name="pixmap"><pixmap>recursos/ondas.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondas.bmp</string></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>288</x><y>305</y><width>225</width><height>28</height></rect></property><property name="text"><string>se autoriza la utilizacion de este programa a la 
+empresa CLS Motores S.A. </string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,128,128);</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>289</x><y>306</y><width>225</width><height>28</height></rect></property><property name="text"><string>se autoriza la utilizacion de este programa a la 
+empresa CLS Motores S.A. </string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(192,192,192);</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>27</x><y>20</y><width>182</width><height>171</height></rect></property><property name="styleSheet"><string>background: transparent;border:2px solid rgb(192,192,192);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="caja_2"><property name="geometry"><rect><x>26</x><y>19</y><width>182</width><height>171</height></rect></property><property name="styleSheet"><string>background: transparent;border:2px solid rgb(255,255,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>291</x><y>289</y><width>232</width><height>16</height></rect></property><property name="text"><string>sabatini - e_mail sabatini@netgate.com.uy - 99'</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>290</x><y>273</y><width>174</width><height>15</height></rect></property><property name="text"><string>SISTEMA INTEGRAL DE STOCKS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_5"><property name="geometry"><rect><x>290</x><y>242</y><width>114</width><height>32</height></rect></property><property name="text"><string>CLS MOTORES   </string></property><property name="font"><font><family>Arial Black</family><pointsize>16</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(192,192,192);</string></property></widget>
+<widget class="QLabel" name="lbl_6"><property name="geometry"><rect><x>289</x><y>241</y><width>114</width><height>32</height></rect></property><property name="text"><string>CLS MOTORES   </string></property><property name="font"><font><family>Arial Black</family><pointsize>16</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,0,0);</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>39</x><y>29</y><width>157</width><height>22</height></rect></property><property name="text"><string>sistema</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN sistema;parametros;ajuste stock;regenera archivos</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+       close all
+       do abre
+       do abre_1
+       go top
+       set order to ar_codigo
+       SET REFRESH TO 30,5
+       do central.spr
+       close data
+ 
+   case m.main=2
+       IF FILE('c:\windows\Win386x.dll')
+       close data
+       sele 1
+       use param
+       do param.spr
+       close data
+       endif
+    case m.main=3
+	IF FILE('c:\win</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="main_2"><property name="geometry"><rect><x>39</x><y>55</y><width>157</width><height>22</height></rect></property><property name="text"><string>parametros</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN sistema;parametros;ajuste stock;regenera archivos</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+       close all
+       do abre
+       do abre_1
+       go top
+       set order to ar_codigo
+       SET REFRESH TO 30,5
+       do central.spr
+       close data
+ 
+   case m.main=2
+       IF FILE('c:\windows\Win386x.dll')
+       close data
+       sele 1
+       use param
+       do param.spr
+       close data
+       endif
+    case m.main=3
+	IF FILE('c:\win</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+<widget class="QPushButton" name="main_3"><property name="geometry"><rect><x>39</x><y>81</y><width>157</width><height>22</height></rect></property><property name="text"><string>ajuste stock</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN sistema;parametros;ajuste stock;regenera archivos</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+       close all
+       do abre
+       do abre_1
+       go top
+       set order to ar_codigo
+       SET REFRESH TO 30,5
+       do central.spr
+       close data
+ 
+   case m.main=2
+       IF FILE('c:\windows\Win386x.dll')
+       close data
+       sele 1
+       use param
+       do param.spr
+       close data
+       endif
+    case m.main=3
+	IF FILE('c:\win</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>3</string></property></widget>
+<widget class="QPushButton" name="main_4"><property name="geometry"><rect><x>39</x><y>107</y><width>157</width><height>22</height></rect></property><property name="text"><string>regenera archivos</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN sistema;parametros;ajuste stock;regenera archivos</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+       close all
+       do abre
+       do abre_1
+       go top
+       set order to ar_codigo
+       SET REFRESH TO 30,5
+       do central.spr
+       close data
+ 
+   case m.main=2
+       IF FILE('c:\windows\Win386x.dll')
+       close data
+       sele 1
+       use param
+       do param.spr
+       close data
+       endif
+    case m.main=3
+	IF FILE('c:\win</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>4</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>38</x><y>157</y><width>157</width><height>22</height></rect></property><property name="text"><string>salida del sistema</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT salida del sistema</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QLabel" name="lbl_7"><property name="geometry"><rect><x>289</x><y>271</y><width>174</width><height>15</height></rect></property><property name="text"><string>SISTEMA INTEGRAL DE STOCKS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QLabel" name="lbl_8"><property name="geometry"><rect><x>291</x><y>289</y><width>232</width><height>16</height></rect></property><property name="text"><string>sabatini - e_mail sabatini@netgate.com.uy - 99'</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(192,192,192);</string></property></widget>
+<widget class="QLabel" name="img_2"><property name="geometry"><rect><x>322</x><y>150</y><width>232</width><height>93</height></rect></property><property name="pixmap"><pixmap>recursos/ondas.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondas.bmp</string></property></widget>
+<widget class="QLabel" name="img_3"><property name="geometry"><rect><x>322</x><y>58</y><width>232</width><height>93</height></rect></property><property name="pixmap"><pixmap>recursos/ondas.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondas.bmp</string></property></widget>
+<widget class="QLabel" name="img_4"><property name="geometry"><rect><x>321</x><y>11</y><width>232</width><height>93</height></rect></property><property name="pixmap"><pixmap>recursos/ondas.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondas.bmp</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>medio1</class>
+ <widget class="QWidget" name="medio1">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>388</width><height>279</height></rect></property>
+  <property name="minimumSize"><size><width>388</width><height>279</height></size></property>
+  <property name="maximumSize"><size><width>388</width><height>279</height></size></property>
+  <property name="windowTitle"><string>MEDIO1</string></property>
+  <property name="styleSheet"><string>QWidget#medio1 { background: rgb(192,192,192); }</string></property>
+  <widget class="QLabel" name="img"><property name="geometry"><rect><x>332</x><y>227</y><width>46</width><height>46</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_2"><property name="geometry"><rect><x>332</x><y>134</y><width>46</width><height>46</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_3"><property name="geometry"><rect><x>332</x><y>87</y><width>46</width><height>46</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_4"><property name="geometry"><rect><x>332</x><y>42</y><width>46</width><height>46</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_5"><property name="geometry"><rect><x>332</x><y>4</y><width>46</width><height>39</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_6"><property name="geometry"><rect><x>331</x><y>180</y><width>46</width><height>46</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>90</x><y>8</y><width>183</width><height>25</height></rect></property><property name="text"><string>parametros de listado</string></property><property name="font"><font><family>Times New Roman</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>20</x><y>41</y><width>338</width><height>205</height></rect></property><property name="styleSheet"><string>background: transparent;border:4px solid rgb(0,0,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="caja_2"><property name="geometry"><rect><x>20</x><y>39</y><width>337</width><height>205</height></rect></property><property name="styleSheet"><string>background: transparent;border:4px solid rgb(255,0,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>43</x><y>71</y><width>43</width><height>15</height></rect></property><property name="text"><string>familias:</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>180</x><y>70</y><width>32</width><height>15</height></rect></property><property name="text"><string>hasta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>89</x><y>7</y><width>183</width><height>25</height></rect></property><property name="text"><string>parametros de listado</string></property><property name="font"><font><family>Times New Roman</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,0,0);</string></property></widget>
+<widget class="QLabel" name="lbl_5"><property name="geometry"><rect><x>41</x><y>95</y><width>43</width><height>15</height></rect></property><property name="text"><string>codigos</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_6"><property name="geometry"><rect><x>40</x><y>135</y><width>46</width><height>15</height></rect></property><property name="text"><string>nombres</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_7"><property name="geometry"><rect><x>178</x><y>110</y><width>32</width><height>15</height></rect></property><property name="text"><string>hasta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_8"><property name="geometry"><rect><x>178</x><y>149</y><width>32</width><height>15</height></rect></property><property name="text"><string>hasta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLineEdit" name="flia1"><property name="geometry"><rect><x>98</x><y>71</y><width>69</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if !empty(flia1)
+
+
+if lastkey()=-1
+   sele jerarq
+   brow 
+   flia1=jq_codigo1+JQ_codigo2+jq_codigo3
+  _curdir=4
+else
+sele jerarq
+locate for alltrim(jq_codigo)=alltrim(flia1)
+if !found()
+  _curobj=3
+else
+flia1=jq_codigo1+jq_codigo2+jq_codigo3
+endif
+
+endif
+
+
+endif</string></property><property name="var" stdset="0"><string>flia1</string></property></widget>
+<widget class="QLineEdit" name="flia2"><property name="geometry"><rect><x>216</x><y>70</y><width>70</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if !empty(flia2)
+
+if lastkey()=-1
+   sele jerarq
+   brow 
+   flia2=jq_codigo1+jq_codigo2+jq_codigo3
+  _curdir=4
+else
+sele jerarq
+locate for alltrim(jq_codigo)=alltrim(flia2)
+if !found()
+  _curobj=3
+else
+flia2=jq_codigo1+jq_codigo2+jq_codigo3
+endif
+
+endif
+
+ELSE
+   FLIA2='999999999'
+endif</string></property><property name="var" stdset="0"><string>flia2</string></property></widget>
+<widget class="QLineEdit" name="dcod"><property name="geometry"><rect><x>43</x><y>110</y><width>129</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! xxxxxxxxxxxxxxxxxxxx</string></property><property name="var" stdset="0"><string>dcod</string></property></widget>
+<widget class="QLineEdit" name="hcod"><property name="geometry"><rect><x>210</x><y>111</y><width>129</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! xxxxxxxxxxxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if empty(hcod)
+   hcod='999999999'
+endif</string></property><property name="var" stdset="0"><string>hcod</string></property></widget>
+<widget class="QLineEdit" name="dnombre"><property name="geometry"><rect><x>41</x><y>149</y><width>132</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxxxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>dnombre=upper(dnombre)</string></property><property name="var" stdset="0"><string>dnombre</string></property></widget>
+<widget class="QLineEdit" name="hnombre"><property name="geometry"><rect><x>208</x><y>149</y><width>130</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxxxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if !empty(hnombre)
+hnombre=upper(hnombre)
+else
+hnombre='ZZZZZZZ'
+endif</string></property><property name="var" stdset="0"><string>hnombre</string></property></widget>
+<widget class="QRadioButton" name="xmin_1"><property name="geometry"><rect><x>28</x><y>200</y><width>134</width><height>19</height></rect></property><property name="text"><string>debajo del minimo</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property><property name="picture" stdset="0"><string>@*RVN debajo del minimo;todos los items</string></property><property name="var" stdset="0"><string>xmin</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="grupo" stdset="0"><string>xmin</string></property></widget>
+<widget class="QRadioButton" name="xmin_2"><property name="geometry"><rect><x>28</x><y>218</y><width>134</width><height>19</height></rect></property><property name="text"><string>todos los items</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property><property name="picture" stdset="0"><string>@*RVN debajo del minimo;todos los items</string></property><property name="var" stdset="0"><string>xmin</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="grupo" stdset="0"><string>xmin</string></property></widget>
+<widget class="QPushButton" name="medio1_1"><property name="geometry"><rect><x>237</x><y>227</y><width>34</width><height>35</height></rect></property><property name="icon"><iconset><normaloff>recursos/print.bmp</normaloff></iconset></property><property name="iconSize"><size><width>30</width><height>31</height></size></property><property name="picture" stdset="0"><string>@*BHT PRINT.BMP;SCREENB.BMP;DELETE.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>print.bmp</string></property></widget>
+<widget class="QPushButton" name="medio1_2"><property name="geometry"><rect><x>274</x><y>227</y><width>34</width><height>35</height></rect></property><property name="icon"><iconset><normaloff>recursos/screenb.bmp</normaloff></iconset></property><property name="iconSize"><size><width>30</width><height>31</height></size></property><property name="picture" stdset="0"><string>@*BHT PRINT.BMP;SCREENB.BMP;DELETE.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>screenb.bmp</string></property></widget>
+<widget class="QPushButton" name="medio1_3"><property name="geometry"><rect><x>311</x><y>227</y><width>34</width><height>35</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete.bmp</normaloff></iconset></property><property name="iconSize"><size><width>30</width><height>31</height></size></property><property name="picture" stdset="0"><string>@*BHT PRINT.BMP;SCREENB.BMP;DELETE.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>3</string></property><property name="imagen" stdset="0"><string>delete.bmp</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

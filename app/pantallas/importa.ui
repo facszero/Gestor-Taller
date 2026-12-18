@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>importa</class>
+ <widget class="QWidget" name="importa">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>259</width><height>115</height></rect></property>
+  <property name="minimumSize"><size><width>259</width><height>115</height></size></property>
+  <property name="maximumSize"><size><width>259</width><height>115</height></size></property>
+  <property name="windowTitle"><string>IMPORTA</string></property>
+  <property name="styleSheet"><string>QWidget#importa { background: rgb(0,128,128); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>12</x><y>13</y><width>230</width><height>15</height></rect></property><property name="text"><string>IMPORTA DATOS DESDE SIST. ANTERIOR</string></property><property name="font"><font><family>Times New Roman</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLineEdit" name="icamino"><property name="geometry"><rect><x>14</x><y>36</y><width>223</width><height>18</height></rect></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</string></property><property name="when" stdset="0"><string>M.ICAMINO=GETDIR('C:\','INDIQUE DIRECTORIO DE DATOS')</string></property><property name="var" stdset="0"><string>M.ICAMINO</string></property></widget>
+<widget class="QPushButton" name="ximporta_1"><property name="geometry"><rect><x>51</x><y>71</y><width>69</width><height>22</height></rect></property><property name="text"><string>IMPORTA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT IMPORTA;CANCELA</string></property><property name="var" stdset="0"><string>XIMPORTA</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="ximporta_2"><property name="geometry"><rect><x>124</x><y>71</y><width>69</width><height>22</height></rect></property><property name="text"><string>CANCELA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT IMPORTA;CANCELA</string></property><property name="var" stdset="0"><string>XIMPORTA</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

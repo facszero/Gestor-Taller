@@ -1,0 +1,1967 @@
+{
+"nombre": "situacio",
+"orientacion": 2,
+"papel": 9,
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 6146.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 2395.833,
+"w": 19583.333,
+"h": 1875.0,
+"expr": "\"SITUACION DE ORDENES\"",
+"fuente": [
+"Times New Roman",
+11,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 729.167
+},
+{
+"tipo": "caja",
+"x": 1770.833,
+"w": 20937.5,
+"h": 2083.333,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 16,
+"y": 729.167
+},
+{
+"tipo": "caja",
+"x": 101979.17,
+"w": 5416.667,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 729.167
+},
+{
+"tipo": "campo",
+"x": 102604.17,
+"w": 4062.5,
+"h": 1354.167,
+"expr": "_pageno",
+"fuente": [
+"Arial",
+7,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1041.667
+},
+{
+"tipo": "etiqueta",
+"x": 1875.0,
+"w": 3645.833,
+"h": 1458.333,
+"expr": "\"ORDEN\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4166.667
+},
+{
+"tipo": "etiqueta",
+"x": 6250.0,
+"w": 3645.833,
+"h": 1458.333,
+"expr": "\"FECHA\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4166.667
+},
+{
+"tipo": "etiqueta",
+"x": 10416.667,
+"w": 3229.167,
+"h": 1458.333,
+"expr": "\"CONO\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4166.667
+},
+{
+"tipo": "etiqueta",
+"x": 14791.667,
+"w": 1979.167,
+"h": 1458.333,
+"expr": "\"CIA\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4166.667
+},
+{
+"tipo": "etiqueta",
+"x": 24375.0,
+"w": 6770.833,
+"h": 1458.333,
+"expr": "\"MATRICULA\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4270.833
+},
+{
+"tipo": "etiqueta",
+"x": 36875.0,
+"w": 4791.667,
+"h": 1458.333,
+"expr": "\"MODELO\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4270.833
+},
+{
+"tipo": "etiqueta",
+"x": 51979.167,
+"w": 4583.333,
+"h": 1458.333,
+"expr": "\"CLIENTE\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4375.0
+},
+{
+"tipo": "caja",
+"x": 1562.5,
+"w": 101562.5,
+"h": 2708.333,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 3333.333
+},
+{
+"tipo": "etiqueta",
+"x": 67500.0,
+"w": 3437.5,
+"h": 1562.5,
+"expr": "\"primaria\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 3750.0
+},
+{
+"tipo": "etiqueta",
+"x": 73958.333,
+"w": 2083.333,
+"h": 1562.5,
+"expr": "\"ampl\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 3750.0
+},
+{
+"tipo": "etiqueta",
+"x": 79062.5,
+"w": 4166.667,
+"h": 1562.5,
+"expr": "\"prometido\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 3854.167
+},
+{
+"tipo": "etiqueta",
+"x": 86979.167,
+"w": 4479.167,
+"h": 1562.5,
+"expr": "\"cumplida\"",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 3958.333
+},
+{
+"tipo": "linea",
+"x": 13645.833,
+"w": 104.167,
+"h": 2500.0,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 3437.5
+},
+{
+"tipo": "linea",
+"x": 23854.167,
+"w": 104.167,
+"h": 2500.0,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 3437.5
+},
+{
+"tipo": "etiqueta",
+"x": 18854.167,
+"w": 4166.667,
+"h": 1458.333,
+"expr": "\"Sniestr\"",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 4166.667
+}
+]
+},
+{
+"tipo": "enc_grupo",
+"alto": 3750.0,
+"expr": "status_s",
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=1,'PRIMARIA CIRCULANDO',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "caja",
+"x": 1562.5,
+"w": 23437.5,
+"h": 2604.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 833.1669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=2,'PRIMARIA CLS MOTORES',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=3,'AMPLIACION',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=4,'TASADO SIN LIQUIDACION',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=5,'TALLER SIN RPTOS.',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=6,'TALLER EN REPARACION',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=7,'AL COBRO',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=8,'OBSERVADO',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "linea",
+"x": 1562.5,
+"w": 108854.17,
+"h": 208.333,
+"expr": null,
+"pen": 2,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 3229.0
+},
+{
+"tipo": "campo",
+"x": 67187.5,
+"w": 4270.833,
+"h": 1770.833,
+"expr": "iif(status_s>3,'f.cobro',' ')",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1354.0
+},
+{
+"tipo": "campo",
+"x": 72291.667,
+"w": 4270.833,
+"h": 1770.833,
+"expr": "iif(status_s>3,'monto',' ')",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1249.833999999999
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=9,'LIQUIDADO',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+},
+{
+"tipo": "campo",
+"x": 2395.833,
+"w": 21666.667,
+"h": 1875.0,
+"expr": "IIF(STATUS_S=10,'RECLAMANTE',' ')",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1145.6669999999995
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 2188.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 5833.333,
+"w": 5312.5,
+"h": 1770.833,
+"expr": "ca_fecha",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 1458.333,
+"w": 4166.667,
+"h": 1770.833,
+"expr": "CA_NUMERO",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 13854.167,
+"w": 5416.667,
+"h": 1770.833,
+"expr": "cia_seg.abrev",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 24062.5,
+"w": 5416.667,
+"h": 1770.833,
+"expr": "trmat",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 11250.0,
+"w": 2291.667,
+"h": 1770.833,
+"expr": "trcomb",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 29687.5,
+"w": 16354.167,
+"h": 1770.833,
+"expr": "alltrim(tbautos.nom2)+' '+alltrim(tbautos.nom1)",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@!\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 50000.0,
+"w": 16666.667,
+"h": 1770.833,
+"expr": "alltrim(clientes.clnom)+' '+alltrim(clientes.clape)+' '+alltrim(clientes.clempre)",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@!\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "linea",
+"x": 1666.667,
+"w": 130312.5,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 2083.1669999999995
+},
+{
+"tipo": "campo",
+"x": 77187.5,
+"w": 5312.5,
+"h": 1770.833,
+"expr": "iif(status_s<6,trfecent,' ')",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 86041.667,
+"w": 937.5,
+"h": 1770.833,
+"expr": "iif(status_s=5 and vtobno=.t. and cia_seg=1,  '#',' ')",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 87291.667,
+"w": 5104.167,
+"h": 1770.833,
+"expr": "iif(status_s>5,dtoc(cumplida),' ')",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 66875.0,
+"w": 4895.833,
+"h": 1770.833,
+"expr": "iif(status_s>3,dtoc(s_fecha7),dtoc(s_fecha2) )",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 71979.167,
+"w": 4791.667,
+"h": 1770.833,
+"expr": "iif(status_s>3,MONTO,dtoc(s_fecha3))",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "linea",
+"x": 66666.667,
+"w": 104.167,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 0.0
+},
+{
+"tipo": "linea",
+"x": 71875.0,
+"w": 104.167,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 0.0
+},
+{
+"tipo": "linea",
+"x": 76979.167,
+"w": 104.167,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 0.0
+},
+{
+"tipo": "linea",
+"x": 87083.333,
+"w": 104.167,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 0.0
+},
+{
+"tipo": "linea",
+"x": 92500.0,
+"w": 104.167,
+"h": 2500.0,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 19583.333,
+"w": 4166.667,
+"h": 1770.833,
+"expr": "alltrim(SNIESTRO)",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "linea",
+"x": 13645.833,
+"w": 104.167,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": -0.16600000000107684
+},
+{
+"tipo": "linea",
+"x": 23854.167,
+"w": 104.167,
+"h": 2395.833,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 46250.0,
+"w": 3541.667,
+"h": 1770.833,
+"expr": "autos.aucolor",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@!\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 92708.333,
+"w": 18020.833,
+"h": 1562.5,
+"expr": "observa1",
+"fuente": [
+"Arial Narrow",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@! XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 82500.0,
+"w": 3437.5,
+"h": 1770.833,
+"expr": "iif(status_s<6,trhorent,' ')",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+}
+]
+},
+{
+"tipo": "pie_grupo",
+"alto": 2188.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 70625.0,
+"w": 6250.0,
+"h": 1770.833,
+"expr": "iif(status_s>5,monto,0)",
+"fuente": [
+"Arial Narrow",
+8,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@Z 9999999.99\"",
+"total": 2,
+"reinicio": 6,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.6660000000047148
+}
+]
+},
+{
+"tipo": "pie_pagina",
+"alto": 5000.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "linea",
+"x": 729.167,
+"w": 84062.5,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 1040.5009999999966
+},
+{
+"tipo": "campo",
+"x": 520.833,
+"w": 11562.5,
+"h": 1354.167,
+"expr": "DATE()",
+"fuente": [
+"Arial",
+7,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1457.1679999999978
+},
+{
+"tipo": "campo",
+"x": 14791.667,
+"w": 9270.833,
+"h": 1354.167,
+"expr": "TIME()",
+"fuente": [
+"Arial",
+7,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1353.0009999999966
+},
+{
+"tipo": "campo",
+"x": 79583.333,
+"w": 4062.5,
+"h": 1354.167,
+"expr": "_pageno",
+"fuente": [
+"Arial",
+7,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1873.8349999999991
+},
+{
+"tipo": "caja",
+"x": 79062.5,
+"w": 5416.667,
+"h": 2187.5,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 1457.1679999999978
+}
+]
+},
+{
+"tipo": "resumen",
+"alto": 10834.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 1145.833,
+"w": 10937.5,
+"h": 6250.0,
+"expr": "\"AXA\r9160850  \r124.DIEGO/VALENTIN\rEDUARDO - 099 185053\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 415.5020000000004
+},
+{
+"tipo": "etiqueta",
+"x": 14166.667,
+"w": 11250.0,
+"h": 6250.0,
+"expr": "\"AIG\r9000330\r113.SEBA  104.GABRIEL\rSEBA - 099 127341\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 311.3349999999991
+},
+{
+"tipo": "etiqueta",
+"x": 27083.333,
+"w": 12708.333,
+"h": 6250.0,
+"expr": "\"PORTO\r4028000\r135.PUBLICO\r119.ALVARO 124.RODRIGO\r\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 207.16799999999785
+},
+{
+"tipo": "etiqueta",
+"x": 40312.5,
+"w": 13125.0,
+"h": 4687.5,
+"expr": "\"LARROSA.099 668900 \rRUIZ0.094440699\r CARLOS PAPAR.099593824\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 1457.1679999999978
+},
+{
+"tipo": "etiqueta",
+"x": 55312.5,
+"w": 16875.0,
+"h": 4687.5,
+"expr": "\"MAPFRE\r7116595 (7108686)\rMARC.099686632 JORGE.099620471\r\"",
+"fuente": [
+"Arial Narrow",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 207.16799999999785
+},
+{
+"tipo": "etiqueta",
+"x": 74895.833,
+"w": 3333.333,
+"h": 1666.667,
+"expr": "\"REAL\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 207.16799999999785
+}
+]
+}
+],
+"variables": []
+}

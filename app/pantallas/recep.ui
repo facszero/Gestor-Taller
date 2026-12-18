@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>recep</class>
+ <widget class="QWidget" name="recep">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>688</width><height>437</height></rect></property>
+  <property name="minimumSize"><size><width>688</width><height>437</height></size></property>
+  <property name="maximumSize"><size><width>688</width><height>437</height></size></property>
+  <property name="windowTitle"><string>RECEP</string></property>
+  <property name="styleSheet"><string>QWidget#recep { background: rgb(0,0,0); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>512</x><y>300</y><width>57</width><height>22</height></rect></property><property name="text"><string>listados</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>515</x><y>327</y><width>45</width><height>22</height></rect></property><property name="text"><string>tablas</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>514</x><y>354</y><width>81</width><height>22</height></rect></property><property name="text"><string>parametros</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>514</x><y>391</y><width>123</width><height>22</height></rect></property><property name="text"><string>salida del sistema</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QLabel" name="lbl_5"><property name="geometry"><rect><x>511</x><y>217</y><width>114</width><height>22</height></rect></property><property name="text"><string>mantenim. autos</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QLabel" name="lbl_6"><property name="geometry"><rect><x>511</x><y>241</y><width>129</width><height>22</height></rect></property><property name="text"><string>mantenim. clientes</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QLabel" name="lbl_7"><property name="geometry"><rect><x>511</x><y>267</y><width>135</width><height>22</height></rect></property><property name="text"><string>generacion ordenes</string></property><property name="font"><font><family>Times New Roman</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,255);</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>473</x><y>215</y><width>31</width><height>26</height></rect></property><property name="icon"><iconset><normaloff>recursos/tilde.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>22</height></size></property><property name="picture" stdset="0"><string>@*BVN TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP</string></property><property name="valid" stdset="0"><string>do case
+     case m.main=1
+       do autos with '       '
+
+     case m.main=2
+      do clientes with 0
+     
+     case m.main=3
+      do ordenes 
+      
+      
+     case m.main=4
+       DO LISTADO.SPR
+ 
+     case m.main=5
+      do tablas.spr
+ 
+     case m.main=6
+      do PAR.spr
+      close all
+
+endcase</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>tilde.bmp</string></property></widget>
+<widget class="QPushButton" name="main_2"><property name="geometry"><rect><x>473</x><y>242</y><width>31</width><height>26</height></rect></property><property name="icon"><iconset><normaloff>recursos/tilde.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>22</height></size></property><property name="picture" stdset="0"><string>@*BVN TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP</string></property><property name="valid" stdset="0"><string>do case
+     case m.main=1
+       do autos with '       '
+
+     case m.main=2
+      do clientes with 0
+     
+     case m.main=3
+      do ordenes 
+      
+      
+     case m.main=4
+       DO LISTADO.SPR
+ 
+     case m.main=5
+      do tablas.spr
+ 
+     case m.main=6
+      do PAR.spr
+      close all
+
+endcase</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>tilde.bmp</string></property></widget>
+<widget class="QPushButton" name="main_3"><property name="geometry"><rect><x>473</x><y>269</y><width>31</width><height>26</height></rect></property><property name="icon"><iconset><normaloff>recursos/tilde.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>22</height></size></property><property name="picture" stdset="0"><string>@*BVN TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP</string></property><property name="valid" stdset="0"><string>do case
+     case m.main=1
+       do autos with '       '
+
+     case m.main=2
+      do clientes with 0
+     
+     case m.main=3
+      do ordenes 
+      
+      
+     case m.main=4
+       DO LISTADO.SPR
+ 
+     case m.main=5
+      do tablas.spr
+ 
+     case m.main=6
+      do PAR.spr
+      close all
+
+endcase</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>3</string></property><property name="imagen" stdset="0"><string>tilde.bmp</string></property></widget>
+<widget class="QPushButton" name="main_4"><property name="geometry"><rect><x>473</x><y>296</y><width>31</width><height>26</height></rect></property><property name="icon"><iconset><normaloff>recursos/tilde.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>22</height></size></property><property name="picture" stdset="0"><string>@*BVN TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP</string></property><property name="valid" stdset="0"><string>do case
+     case m.main=1
+       do autos with '       '
+
+     case m.main=2
+      do clientes with 0
+     
+     case m.main=3
+      do ordenes 
+      
+      
+     case m.main=4
+       DO LISTADO.SPR
+ 
+     case m.main=5
+      do tablas.spr
+ 
+     case m.main=6
+      do PAR.spr
+      close all
+
+endcase</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>4</string></property><property name="imagen" stdset="0"><string>tilde.bmp</string></property></widget>
+<widget class="QPushButton" name="main_5"><property name="geometry"><rect><x>473</x><y>323</y><width>31</width><height>26</height></rect></property><property name="icon"><iconset><normaloff>recursos/tilde.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>22</height></size></property><property name="picture" stdset="0"><string>@*BVN TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP</string></property><property name="valid" stdset="0"><string>do case
+     case m.main=1
+       do autos with '       '
+
+     case m.main=2
+      do clientes with 0
+     
+     case m.main=3
+      do ordenes 
+      
+      
+     case m.main=4
+       DO LISTADO.SPR
+ 
+     case m.main=5
+      do tablas.spr
+ 
+     case m.main=6
+      do PAR.spr
+      close all
+
+endcase</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>5</string></property><property name="imagen" stdset="0"><string>tilde.bmp</string></property></widget>
+<widget class="QPushButton" name="main_6"><property name="geometry"><rect><x>473</x><y>350</y><width>31</width><height>26</height></rect></property><property name="icon"><iconset><normaloff>recursos/tilde.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>22</height></size></property><property name="picture" stdset="0"><string>@*BVN TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP;TILDE.BMP</string></property><property name="valid" stdset="0"><string>do case
+     case m.main=1
+       do autos with '       '
+
+     case m.main=2
+      do clientes with 0
+     
+     case m.main=3
+      do ordenes 
+      
+      
+     case m.main=4
+       DO LISTADO.SPR
+ 
+     case m.main=5
+      do tablas.spr
+ 
+     case m.main=6
+      do PAR.spr
+      close all
+
+endcase</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>6</string></property><property name="imagen" stdset="0"><string>tilde.bmp</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>474</x><y>383</y><width>30</width><height>28</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete.bmp</normaloff></iconset></property><property name="iconSize"><size><width>26</width><height>24</height></size></property><property name="picture" stdset="0"><string>@*BHT DELETE.BMP</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>delete.bmp</string></property></widget>
+<widget class="QLabel" name="img"><property name="geometry"><rect><x>38</x><y>30</y><width>192</width><height>165</height></rect></property><property name="pixmap"><pixmap>recursos/fondo97.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>fondo97.bmp</string></property></widget>
+<widget class="QLabel" name="img_2"><property name="geometry"><rect><x>40</x><y>180</y><width>207</width><height>54</height></rect></property><property name="pixmap"><pixmap>recursos/yy.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>yy.bmp</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

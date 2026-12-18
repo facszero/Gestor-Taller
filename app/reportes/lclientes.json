@@ -1,0 +1,522 @@
+{
+"nombre": "lclientes",
+"orientacion": 1,
+"papel": 9,
+"variables": [
+{
+"nombre": "cantidad",
+"expr": "CLCOD",
+"total": 1,
+"reinicio": 1,
+"inicial": "0"
+}
+],
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 7600.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 0,
+"w": 40000,
+"h": 2200,
+"expr": "ALLTRIM(PARAM.P_EMPRE)",
+"fuente": [
+"Arial",
+12,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0
+},
+{
+"tipo": "campo",
+"x": 53000,
+"w": 20000,
+"h": 1600,
+"expr": "DTOC(DATE())+\"   Pág. \"+ALLTRIM(STR(_pageno))",
+"fuente": [
+"Arial",
+8,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0
+},
+{
+"tipo": "campo",
+"x": 0,
+"w": 73000,
+"h": 2000,
+"expr": "XTITULO",
+"fuente": [
+"Arial",
+11,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 2400
+},
+{
+"tipo": "linea",
+"x": 0,
+"w": 73000,
+"h": 104,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 4900
+},
+{
+"tipo": "etiqueta",
+"x": 0,
+"w": 5000,
+"h": 1600,
+"expr": "\"Código\"",
+"fuente": [
+"Arial",
+9,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5300
+},
+{
+"tipo": "etiqueta",
+"x": 6000,
+"w": 20000,
+"h": 1600,
+"expr": "\"Nombre\"",
+"fuente": [
+"Arial",
+9,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5300
+},
+{
+"tipo": "etiqueta",
+"x": 27000,
+"w": 15000,
+"h": 1600,
+"expr": "\"Dirección\"",
+"fuente": [
+"Arial",
+9,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5300
+},
+{
+"tipo": "etiqueta",
+"x": 43000,
+"w": 15500,
+"h": 1600,
+"expr": "\"Teléfono\"",
+"fuente": [
+"Arial",
+9,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5300
+},
+{
+"tipo": "etiqueta",
+"x": 59500,
+"w": 13500,
+"h": 1600,
+"expr": "\"Localidad\"",
+"fuente": [
+"Arial",
+9,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5300
+},
+{
+"tipo": "linea",
+"x": 0,
+"w": 73000,
+"h": 104,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 7100
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 1900.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 0,
+"w": 5000,
+"h": 1600,
+"expr": "CLCOD",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 200
+},
+{
+"tipo": "campo",
+"x": 6000,
+"w": 20000,
+"h": 1600,
+"expr": "NOMBRE",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": true,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 200
+},
+{
+"tipo": "campo",
+"x": 27000,
+"w": 15000,
+"h": 1600,
+"expr": "CLDIR",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": true,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 200
+},
+{
+"tipo": "campo",
+"x": 43000,
+"w": 15500,
+"h": 1600,
+"expr": "TELEFONOS",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": true,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 200
+},
+{
+"tipo": "campo",
+"x": 59500,
+"w": 13500,
+"h": 1600,
+"expr": "LOCALIDAD",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": true,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 200
+}
+]
+},
+{
+"tipo": "resumen",
+"alto": 2600.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "linea",
+"x": 0,
+"w": 73000,
+"h": 104,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 0,
+"y": 300
+},
+{
+"tipo": "campo",
+"x": 0,
+"w": 30000,
+"h": 1600,
+"expr": "\"Total de clientes: \"+ALLTRIM(STR(cantidad))",
+"fuente": [
+"Arial",
+9,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 600
+}
+]
+}
+]
+}

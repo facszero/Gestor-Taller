@@ -1,0 +1,453 @@
+{
+"nombre": "tareas",
+"orientacion": 1,
+"papel": 1,
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 7500.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 2187.5,
+"w": 27604.167,
+"h": 1666.667,
+"expr": "\"TAREAS REALIZADAS SOBRE VEHICULOS\"",
+"fuente": [
+"Arial",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 625.0
+},
+{
+"tipo": "etiqueta",
+"x": 2291.667,
+"w": 5000.0,
+"h": 1666.667,
+"expr": "\"CODIGO\r\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5000.0
+},
+{
+"tipo": "etiqueta",
+"x": 11041.667,
+"w": 5000.0,
+"h": 1666.667,
+"expr": "\"NOMBRE\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 5000.0
+},
+{
+"tipo": "etiqueta",
+"x": 41250.0,
+"w": 5833.333,
+"h": 3333.333,
+"expr": "\"TIEMPO\rhs.min\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 3750.0
+},
+{
+"tipo": "caja",
+"x": 1250.0,
+"w": 54687.5,
+"h": 3958.333,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 3125.0
+},
+{
+"tipo": "etiqueta",
+"x": 54895.833,
+"w": 1562.5,
+"h": 1250.0,
+"expr": "\"pag\"",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 729.167
+},
+{
+"tipo": "campo",
+"x": 56770.833,
+"w": 4375.0,
+"h": 1458.333,
+"expr": "_pageno",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 729.167
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 1771.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 2083.333,
+"w": 5000.0,
+"h": 1666.667,
+"expr": "Odato.st_codigo",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 8645.833,
+"w": 28333.333,
+"h": 1666.667,
+"expr": "Odato.st_nombre",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+},
+{
+"tipo": "campo",
+"x": 40312.5,
+"w": 8125.0,
+"h": 1666.667,
+"expr": "Odato.lo_cant",
+"fuente": [
+"Arial",
+8,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@Z 9999.99\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 0.0
+}
+]
+},
+{
+"tipo": "pie_pagina",
+"alto": 5000.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "linea",
+"x": 2291.667,
+"w": 46458.333,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 1041.5009999999984
+},
+{
+"tipo": "campo",
+"x": 2916.667,
+"w": 11562.5,
+"h": 1458.333,
+"expr": "date()",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1562.333999999999
+},
+{
+"tipo": "campo",
+"x": 15937.5,
+"w": 9270.833,
+"h": 1458.333,
+"expr": "time()",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1666.5009999999984
+},
+{
+"tipo": "etiqueta",
+"x": 42916.667,
+"w": 1562.5,
+"h": 1250.0,
+"expr": "\"pag\"",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 1354.0009999999984
+},
+{
+"tipo": "campo",
+"x": 44791.667,
+"w": 4375.0,
+"h": 1458.333,
+"expr": "_pageno",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 1354.0009999999984
+}
+]
+}
+],
+"variables": []
+}

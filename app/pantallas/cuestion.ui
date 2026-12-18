@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cuestion</class>
+ <widget class="QWidget" name="cuestion">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>362</width><height>83</height></rect></property>
+  <property name="minimumSize"><size><width>362</width><height>83</height></size></property>
+  <property name="maximumSize"><size><width>362</width><height>83</height></size></property>
+  <property name="windowTitle"><string>CUESTION</string></property>
+  <property name="styleSheet"><string>QWidget#cuestion { background: rgb(0,0,128); }</string></property>
+  <widget class="QFrame" name="caja"><property name="geometry"><rect><x>10</x><y>4</y><width>338</width><height>72</height></rect></property><property name="styleSheet"><string>background: transparent;border:2px solid black;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>57</x><y>13</y><width>234</width><height>18</height></rect></property><property name="text"><string>ORDEN NO EXISTE, DESEA CREARLA?</string></property><property name="font"><font><family>Times New Roman</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>56</x><y>11</y><width>234</width><height>18</height></rect></property><property name="text"><string>ORDEN NO EXISTE, DESEA CREARLA?</string></property><property name="font"><font><family>Times New Roman</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,255,255);</string></property></widget>
+<widget class="QPushButton" name="cuestion_1"><property name="geometry"><rect><x>36</x><y>35</y><width>142</width><height>22</height></rect></property><property name="text"><string>SI, CREO UNA NUEVA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SI, CREO UNA NUEVA;NO, SE CANCELA</string></property><property name="var" stdset="0"><string>M.CUESTION</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="cuestion_2"><property name="geometry"><rect><x>182</x><y>35</y><width>142</width><height>22</height></rect></property><property name="text"><string>NO, SE CANCELA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SI, CREO UNA NUEVA;NO, SE CANCELA</string></property><property name="var" stdset="0"><string>M.CUESTION</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+<widget class="QFrame" name="caja_2"><property name="geometry"><rect><x>9</x><y>3</y><width>338</width><height>72</height></rect></property><property name="styleSheet"><string>background: transparent;border:2px solid rgb(0,255,255);</string></property><property name="enabled"><bool>false</bool></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

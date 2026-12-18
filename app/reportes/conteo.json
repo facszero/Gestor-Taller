@@ -1,0 +1,399 @@
+{
+"nombre": "conteo",
+"orientacion": 1,
+"papel": 1,
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 4688.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "linea",
+"x": 1041.667,
+"w": 29791.667,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 0.0
+},
+{
+"tipo": "linea",
+"x": 1250.0,
+"w": 29687.5,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 312.5
+},
+{
+"tipo": "linea",
+"x": 729.167,
+"w": 30208.333,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 1979.167
+},
+{
+"tipo": "etiqueta",
+"x": 1354.167,
+"w": 27604.167,
+"h": 1666.667,
+"expr": "\"LISTADO PARA RECUENTO POR LOCACION\"",
+"fuente": [
+"Times New Roman",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 520.833
+},
+{
+"tipo": "linea",
+"x": 416.667,
+"w": 81562.5,
+"h": 208.333,
+"expr": null,
+"pen": 2,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 4166.667
+},
+{
+"tipo": "etiqueta",
+"x": 73958.333,
+"w": 4270.833,
+"h": 1666.667,
+"expr": "\"CLS MOTORES\"",
+"fuente": [
+"Times New Roman",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 208.333
+},
+{
+"tipo": "caja",
+"x": 73645.833,
+"w": 5000.0,
+"h": 1875.0,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 16,
+"y": 104.167
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 1875.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 13125.0,
+"w": 10312.5,
+"h": 1666.667,
+"expr": "Listado.ar_codigo",
+"fuente": [
+"Times New Roman",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"@A\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.5000000000009095
+},
+{
+"tipo": "campo",
+"x": 24479.167,
+"w": 18229.167,
+"h": 1666.667,
+"expr": "Listado.ar_nombre",
+"fuente": [
+"Times New Roman",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.5000000000009095
+},
+{
+"tipo": "linea",
+"x": 0.0,
+"w": 82291.667,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 1770.333999999999
+},
+{
+"tipo": "campo",
+"x": 44062.5,
+"w": 10416.667,
+"h": 1770.833,
+"expr": "Listado.cant",
+"fuente": [
+"Times New Roman",
+10,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": "\"99999.99\"",
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.5000000000009095
+},
+{
+"tipo": "campo",
+"x": 2708.333,
+"w": 8645.833,
+"h": 1770.833,
+"expr": "Listado.locacion",
+"fuente": [
+"Times New Roman",
+10,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.5000000000009095
+}
+]
+},
+{
+"tipo": "pie_pagina",
+"alto": 3542.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 2500.0,
+"w": 12604.167,
+"h": 1770.833,
+"expr": "\"Page:\"+\" \"+ALLTRIM(STR(_pageno))",
+"fuente": [
+"Times New Roman",
+10,
+2
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 728.6669999999995
+},
+{
+"tipo": "linea",
+"x": 625.0,
+"w": 81145.833,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 312.0009999999984
+}
+]
+}
+],
+"variables": []
+}

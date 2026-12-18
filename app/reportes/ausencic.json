@@ -1,0 +1,540 @@
+{
+"nombre": "ausencic",
+"orientacion": 1,
+"papel": 1,
+"bandas": [
+{
+"tipo": "encabezado",
+"alto": 8646.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 2500.0,
+"w": 39791.667,
+"h": 2395.833,
+"expr": "\"CLIENTES QUE NO CONCURREN DESDE \"",
+"fuente": [
+"Times New Roman",
+14,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 729.167
+},
+{
+"tipo": "campo",
+"x": 42708.333,
+"w": 11666.667,
+"h": 2500.0,
+"expr": "DFECHA",
+"fuente": [
+"Times New Roman",
+14,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 520.833
+},
+{
+"tipo": "etiqueta",
+"x": 3333.333,
+"w": 33541.667,
+"h": 1562.5,
+"expr": "\"CLIENTE                     NOMBRE                 TELEFONOS           \"",
+"fuente": [
+"Arial",
+9,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 6145.833
+},
+{
+"tipo": "caja",
+"x": 1354.167,
+"w": 77708.333,
+"h": 3333.333,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"relleno": 0,
+"curva": 0,
+"y": 4895.833
+},
+{
+"tipo": "campo",
+"x": 65833.333,
+"w": 11666.667,
+"h": 1666.667,
+"expr": "_pageno",
+"fuente": [
+"Courier New",
+8,
+1
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 729.167
+},
+{
+"tipo": "etiqueta",
+"x": 62395.833,
+"w": 2916.667,
+"h": 1458.333,
+"expr": "\"PAG:\"",
+"fuente": [
+"Courier New",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 833.333
+},
+{
+"tipo": "campo",
+"x": 57812.5,
+"w": 10208.333,
+"h": 1666.667,
+"expr": "DATE()",
+"fuente": [
+"Courier New",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 2604.167
+},
+{
+"tipo": "campo",
+"x": 68645.833,
+"w": 7812.5,
+"h": 1666.667,
+"expr": "TIME()",
+"fuente": [
+"Courier New",
+8,
+1
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 2604.167
+},
+{
+"tipo": "etiqueta",
+"x": 43541.667,
+"w": 32500.0,
+"h": 1666.667,
+"expr": "\"matricula    modelo          año  fecha\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 6041.667
+}
+]
+},
+{
+"tipo": "detalle",
+"alto": 1563.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "campo",
+"x": 41666.667,
+"w": 6875.0,
+"h": 1458.333,
+"expr": "TRMAT",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 68020.833,
+"w": 3750.0,
+"h": 1458.333,
+"expr": "Autos.auano",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 6666.667,
+"w": 18020.833,
+"h": 1458.333,
+"expr": "CL_NOMBRE",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 25000.0,
+"w": 8645.833,
+"h": 1458.333,
+"expr": "Clientes.cltel1",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 33854.167,
+"w": 7500.0,
+"h": 1458.333,
+"expr": "Clientes.cltel2",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 49791.667,
+"w": 17604.167,
+"h": 1458.333,
+"expr": "alltrim(tbautos.nom2)+'/'+alltrim(Tbautos.nom1)",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 1354.167,
+"w": 5000.0,
+"h": 1458.333,
+"expr": "CLCOD",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+},
+{
+"tipo": "campo",
+"x": 72395.833,
+"w": 6458.333,
+"h": 1458.333,
+"expr": "CUMPLIDA",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": -0.16600000000107684
+}
+]
+},
+{
+"tipo": "pie_pagina",
+"alto": 5000.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": []
+}
+],
+"variables": []
+}

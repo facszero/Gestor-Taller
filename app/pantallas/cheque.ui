@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cheque</class>
+ <widget class="QWidget" name="cheque">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>342</width><height>179</height></rect></property>
+  <property name="minimumSize"><size><width>342</width><height>179</height></size></property>
+  <property name="maximumSize"><size><width>342</width><height>179</height></size></property>
+  <property name="windowTitle"><string>CHEQUE</string></property>
+  <property name="styleSheet"><string>QWidget#cheque { background: rgb(192,192,192); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>49</x><y>11</y><width>270</width><height>18</height></rect></property><property name="text"><string>CHEQUES RECIBIDOS (vencimientos)</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,0);</string></property></widget>
+<widget class="QLineEdit" name="xdesde"><property name="geometry"><rect><x>146</x><y>48</y><width>104</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>xdesde</string></property></widget>
+<widget class="QLineEdit" name="xhasta"><property name="geometry"><rect><x>146</x><y>72</y><width>104</width><height>17</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>xhasta</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>96</x><y>108</y><width>42</width><height>42</height></rect></property><property name="icon"><iconset><normaloff>recursos/monitor.bmp</normaloff></iconset></property><property name="iconSize"><size><width>38</width><height>38</height></size></property><property name="picture" stdset="0"><string>@*BHN MONITOR.BMP;IMPRIMO.BMP</string></property><property name="valid" stdset="0"><string>if xhasta=ctod('00/00/00')
+   xhasta=ctod('31/12/2056')
+endif
+   sele 1
+   use j:\amadeus\cls motores5\checodeu shared
+   select id_cab, id_cabr, id_cab_sta,ch_fecven,ba_codigo,ta_pagos ;
+   from checodeu where(ba_codigo&lt;&gt;'      ') into table ch.dbf
+      
+   sele 2
+   use j:\amadeus\cls motores5\cabsdeud shared
+   set order to id_cab
+   
+   sele ch
+   delete for ch_fecven&lt;xdesde 
+   delete for </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>monitor.bmp</string></property></widget>
+<widget class="QPushButton" name="main_2"><property name="geometry"><rect><x>142</x><y>108</y><width>42</width><height>42</height></rect></property><property name="icon"><iconset><normaloff>recursos/imprimo.bmp</normaloff></iconset></property><property name="iconSize"><size><width>38</width><height>38</height></size></property><property name="picture" stdset="0"><string>@*BHN MONITOR.BMP;IMPRIMO.BMP</string></property><property name="valid" stdset="0"><string>if xhasta=ctod('00/00/00')
+   xhasta=ctod('31/12/2056')
+endif
+   sele 1
+   use j:\amadeus\cls motores5\checodeu shared
+   select id_cab, id_cabr, id_cab_sta,ch_fecven,ba_codigo,ta_pagos ;
+   from checodeu where(ba_codigo&lt;&gt;'      ') into table ch.dbf
+      
+   sele 2
+   use j:\amadeus\cls motores5\cabsdeud shared
+   set order to id_cab
+   
+   sele ch
+   delete for ch_fecven&lt;xdesde 
+   delete for </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>imprimo.bmp</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>96</x><y>48</y><width>35</width><height>15</height></rect></property><property name="text"><string>desde</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>96</x><y>72</y><width>32</width><height>15</height></rect></property><property name="text"><string>hasta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>48</x><y>10</y><width>270</width><height>18</height></rect></property><property name="text"><string>CHEQUES RECIBIDOS (vencimientos)</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>193</x><y>109</y><width>44</width><height>41</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete.bmp</normaloff></iconset></property><property name="iconSize"><size><width>40</width><height>37</height></size></property><property name="picture" stdset="0"><string>@*BHT DELETE.BMP</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>delete.bmp</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>55</x><y>39</y><width>243</width><height>127</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(0,0,128);</string></property><property name="enabled"><bool>false</bool></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

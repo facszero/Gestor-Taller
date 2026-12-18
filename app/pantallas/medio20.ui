@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>medio20</class>
+ <widget class="QWidget" name="medio20">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>208</width><height>51</height></rect></property>
+  <property name="minimumSize"><size><width>208</width><height>51</height></size></property>
+  <property name="maximumSize"><size><width>208</width><height>51</height></size></property>
+  <property name="windowTitle"><string>MEDIO20</string></property>
+  <property name="styleSheet"><string>QWidget#medio20 { background: rgb(255,0,0); }</string></property>
+  <widget class="QPushButton" name="medio1_1"><property name="geometry"><rect><x>6</x><y>6</y><width>37</width><height>36</height></rect></property><property name="icon"><iconset><normaloff>recursos/excell.bmp</normaloff></iconset></property><property name="iconSize"><size><width>33</width><height>32</height></size></property><property name="picture" stdset="0"><string>@*BHT EXCELL.BMP</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>excell.bmp</string></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>55</x><y>0</y><width>155</width><height>50</height></rect></property><property name="text"><string>GENERAR " INF-AIG.XLS"</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

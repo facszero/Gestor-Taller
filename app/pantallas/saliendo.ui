@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>saliendo</class>
+ <widget class="QWidget" name="saliendo">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>494</width><height>288</height></rect></property>
+  <property name="minimumSize"><size><width>494</width><height>288</height></size></property>
+  <property name="maximumSize"><size><width>494</width><height>288</height></size></property>
+  <property name="windowTitle"><string>SALIENDO</string></property>
+  <property name="styleSheet"><string>QWidget#saliendo { background: rgb(192,192,192); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>106</x><y>24</y><width>45</width><height>15</height></rect></property><property name="text"><string>saliendo</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

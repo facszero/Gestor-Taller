@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>medio0</class>
+ <widget class="QWidget" name="medio0">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>127</width><height>54</height></rect></property>
+  <property name="minimumSize"><size><width>127</width><height>54</height></size></property>
+  <property name="maximumSize"><size><width>127</width><height>54</height></size></property>
+  <property name="windowTitle"><string>MEDIO0</string></property>
+  <property name="styleSheet"><string>QWidget#medio0 { background: rgb(255,0,0); }</string></property>
+  <widget class="QPushButton" name="medio1_1"><property name="geometry"><rect><x>6</x><y>6</y><width>34</width><height>35</height></rect></property><property name="icon"><iconset><normaloff>recursos/screenb.bmp</normaloff></iconset></property><property name="iconSize"><size><width>30</width><height>31</height></size></property><property name="picture" stdset="0"><string>@*BHT SCREENB.BMP;PRINT.BMP;DELETE.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>screenb.bmp</string></property></widget>
+<widget class="QPushButton" name="medio1_2"><property name="geometry"><rect><x>43</x><y>6</y><width>34</width><height>35</height></rect></property><property name="icon"><iconset><normaloff>recursos/print.bmp</normaloff></iconset></property><property name="iconSize"><size><width>30</width><height>31</height></size></property><property name="picture" stdset="0"><string>@*BHT SCREENB.BMP;PRINT.BMP;DELETE.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>print.bmp</string></property></widget>
+<widget class="QPushButton" name="medio1_3"><property name="geometry"><rect><x>80</x><y>6</y><width>34</width><height>35</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete.bmp</normaloff></iconset></property><property name="iconSize"><size><width>30</width><height>31</height></size></property><property name="picture" stdset="0"><string>@*BHT SCREENB.BMP;PRINT.BMP;DELETE.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.medio1</string></property><property name="opcion" stdset="0"><string>3</string></property><property name="imagen" stdset="0"><string>delete.bmp</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

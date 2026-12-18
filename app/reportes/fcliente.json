@@ -1,0 +1,476 @@
+{
+"nombre": "fcliente",
+"orientacion": 1,
+"papel": 1,
+"bandas": [
+{
+"tipo": "titulo",
+"alto": 30313.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": [
+{
+"tipo": "etiqueta",
+"x": 9375.0,
+"w": 4166.667,
+"h": 1458.333,
+"expr": "\"CLIENTE\"",
+"fuente": [
+"Arial",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 18958.333
+},
+{
+"tipo": "campo",
+"x": 18437.5,
+"w": 18020.833,
+"h": 1875.0,
+"expr": "Clientes.clnom",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 18958.333
+},
+{
+"tipo": "campo",
+"x": 36666.667,
+"w": 16145.833,
+"h": 1875.0,
+"expr": "Clientes.clape",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 18854.167
+},
+{
+"tipo": "campo",
+"x": 18333.333,
+"w": 22500.0,
+"h": 1666.667,
+"expr": "Clientes.cldir",
+"fuente": [
+"Courier New",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 21145.833
+},
+{
+"tipo": "etiqueta",
+"x": 9479.167,
+"w": 2187.5,
+"h": 1458.333,
+"expr": "\"RUC\"",
+"fuente": [
+"Arial",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 23229.167
+},
+{
+"tipo": "campo",
+"x": 18437.5,
+"w": 13854.167,
+"h": 1666.667,
+"expr": "Clientes.clruc",
+"fuente": [
+"Courier New",
+8,
+0
+],
+"alinear": 1,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 23333.333
+},
+{
+"tipo": "linea",
+"x": 7812.5,
+"w": 45416.667,
+"h": 104.167,
+"expr": null,
+"pen": 1,
+"patron_pen": 8,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+0,
+0,
+0
+],
+"relleno": 0,
+"curva": 1,
+"y": 18541.667
+},
+{
+"tipo": "etiqueta",
+"x": 9270.833,
+"w": 4687.5,
+"h": 1458.333,
+"expr": "\"Direccion\"",
+"fuente": [
+"Arial",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 20937.5
+},
+{
+"tipo": "campo",
+"x": 53958.333,
+"w": 7187.5,
+"h": 1458.333,
+"expr": "date()",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 26458.333
+},
+{
+"tipo": "campo",
+"x": 53958.333,
+"w": 4583.333,
+"h": 1458.333,
+"expr": "TIME()",
+"fuente": [
+"Arial",
+7,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 28020.833
+},
+{
+"tipo": "etiqueta",
+"x": 9583.333,
+"w": 3333.333,
+"h": 1666.667,
+"expr": "\"Tel.\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 25312.5
+},
+{
+"tipo": "campo",
+"x": 18437.5,
+"w": 14270.833,
+"h": 1666.667,
+"expr": "Clientes.cltel1",
+"fuente": [
+"Courier New",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 25312.5
+},
+{
+"tipo": "campo",
+"x": 32812.5,
+"w": 14062.5,
+"h": 1666.667,
+"expr": "Clientes.cltel2",
+"fuente": [
+"Courier New",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 25312.5
+},
+{
+"tipo": "etiqueta",
+"x": 9687.5,
+"w": 2500.0,
+"h": 1666.667,
+"expr": "\"Fax\"",
+"fuente": [
+"Courier New",
+10,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"y": 27708.333
+},
+{
+"tipo": "campo",
+"x": 18437.5,
+"w": 18645.833,
+"h": 1666.667,
+"expr": "Clientes.clfax",
+"fuente": [
+"Courier New",
+8,
+0
+],
+"alinear": 0,
+"color": [
+0,
+0,
+0
+],
+"fondo": [
+255,
+255,
+255
+],
+"transparente": true,
+"picture": null,
+"total": 0,
+"reinicio": 1,
+"estirar": false,
+"flotar": false,
+"cuando": null,
+"sin_repetir": false,
+"y": 27395.833
+}
+]
+},
+{
+"tipo": "encabezado",
+"alto": 4792.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": []
+},
+{
+"tipo": "detalle",
+"alto": 11875.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": []
+},
+{
+"tipo": "pie_pagina",
+"alto": 3438.0,
+"expr": null,
+"nueva_pagina": false,
+"repetir_enc": false,
+"objetos": []
+}
+],
+"variables": []
+}

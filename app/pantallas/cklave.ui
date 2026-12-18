@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cklave</class>
+ <widget class="QWidget" name="cklave">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>175</width><height>191</height></rect></property>
+  <property name="minimumSize"><size><width>175</width><height>191</height></size></property>
+  <property name="maximumSize"><size><width>175</width><height>191</height></size></property>
+  <property name="windowTitle"><string>CKLAVE</string></property>
+  <property name="styleSheet"><string>QWidget#cklave { background: rgb(192,192,192); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>35</x><y>14</y><width>106</width><height>16</height></rect></property><property name="text"><string>CAMBIO DE CLAVE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>42</x><y>91</y><width>93</width><height>15</height></rect></property><property name="text"><string>digite nueva clave</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>41</x><y>128</y><width>94</width><height>15</height></rect></property><property name="text"><string>repita nueva clave</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>34</x><y>13</y><width>106</width><height>16</height></rect></property><property name="text"><string>CAMBIO DE CLAVE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,0,0);</string></property></widget>
+<widget class="QLabel" name="lbl_5"><property name="geometry"><rect><x>41</x><y>46</y><width>92</width><height>15</height></rect></property><property name="text"><string>digite clave actual</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property></widget>
+<widget class="QLabel" name="lbl_6"><property name="geometry"><rect><x>41</x><y>89</y><width>93</width><height>15</height></rect></property><property name="text"><string>digite nueva clave</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_7"><property name="geometry"><rect><x>40</x><y>127</y><width>94</width><height>15</height></rect></property><property name="text"><string>repita nueva clave</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>28</x><y>37</y><width>113</width><height>138</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(255,255,255);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLineEdit" name="klave1"><property name="geometry"><rect><x>51</x><y>67</y><width>64</width><height>15</height></rect></property><property name="font"><font><family>MS Outlook</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,255);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! xxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if alltrim(klave1)=alltrim(m.klave)
+   _curobj=3
+else
+   wait window 'clave incorrecta'
+   _curobj=1
+endif</string></property><property name="var" stdset="0"><string>klave1</string></property></widget>
+<widget class="QLineEdit" name="klave2"><property name="geometry"><rect><x>49</x><y>110</y><width>65</width><height>15</height></rect></property><property name="font"><font><family>MS Outlook</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,255);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! XXXXXXXXXX</string></property><property name="when" stdset="0"><string>klave1=klave.klave</string></property><property name="var" stdset="0"><string>m.klave2</string></property></widget>
+<widget class="QLineEdit" name="klave3"><property name="geometry"><rect><x>48</x><y>147</y><width>65</width><height>15</height></rect></property><property name="font"><font><family>MS Outlook</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,255);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K*T XXXXXXXXXX</string></property><property name="valid" stdset="0"><string>if klave1=klave.klave and ;
+ klave2=klave3
+ replace klave with upper(klave2)
+ skip 0
+ M.KLAVE=UPPER(KLAVE2) 
+ CLEAR READ
+else
+  wait window 'no es correcta la segunda digitacion'
+  _curobj=4
+endif</string></property><property name="when" stdset="0"><string>klave1=klave.klave</string></property><property name="var" stdset="0"><string>m.klave3</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

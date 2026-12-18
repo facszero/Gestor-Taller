@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>usuario</class>
+ <widget class="QWidget" name="usuario">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>440</width><height>364</height></rect></property>
+  <property name="minimumSize"><size><width>440</width><height>364</height></size></property>
+  <property name="maximumSize"><size><width>440</width><height>364</height></size></property>
+  <property name="windowTitle"><string>USUARIO</string></property>
+  <property name="styleSheet"><string>QWidget#usuario { background: rgb(192,192,192); }</string></property>
+  <widget class="QFrame" name="caja"><property name="geometry"><rect><x>356</x><y>318</y><width>51</width><height>29</height></rect></property><property name="styleSheet"><string>background:rgb(128,0,0);border:1px solid rgb(255,0,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>188</x><y>18</y><width>53</width><height>16</height></rect></property><property name="text"><string>USUARIO</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>188</x><y>34</y><width>43</width><height>16</height></rect></property><property name="text"><string>CLAVE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>189</x><y>54</y><width>51</width><height>16</height></rect></property><property name="text"><string>NOMBRE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>277</x><y>201</y><width>89</width><height>16</height></rect></property><property name="text"><string>HERRAMIENTAS</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_5"><property name="geometry"><rect><x>275</x><y>100</y><width>50</width><height>16</height></rect></property><property name="text"><string>TABLAS</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_6"><property name="geometry"><rect><x>161</x><y>188</y><width>57</width><height>16</height></rect></property><property name="text"><string>CLIENTES</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_7"><property name="geometry"><rect><x>163</x><y>100</y><width>43</width><height>16</height></rect></property><property name="text"><string>AUTOS</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_8"><property name="geometry"><rect><x>29</x><y>100</y><width>54</width><height>16</height></rect></property><property name="text"><string>ORDENES</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_9"><property name="geometry"><rect><x>27</x><y>26</y><width>139</width><height>32</height></rect></property><property name="text"><string>USUARIOS</string></property><property name="font"><font><family>Arial Black</family><pointsize>16</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QLabel" name="lbl_10"><property name="geometry"><rect><x>26</x><y>24</y><width>139</width><height>32</height></rect></property><property name="text"><string>USUARIOS</string></property><property name="font"><font><family>Arial Black</family><pointsize>16</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property></widget>
+<widget class="QLabel" name="lbl_11"><property name="geometry"><rect><x>187</x><y>33</y><width>43</width><height>16</height></rect></property><property name="text"><string>CLAVE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property></widget>
+<widget class="QLabel" name="lbl_12"><property name="geometry"><rect><x>188</x><y>53</y><width>51</width><height>16</height></rect></property><property name="text"><string>NOMBRE</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property></widget>
+<widget class="QLabel" name="lbl_13"><property name="geometry"><rect><x>28</x><y>99</y><width>54</width><height>16</height></rect></property><property name="text"><string>ORDENES</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_14"><property name="geometry"><rect><x>162</x><y>99</y><width>43</width><height>16</height></rect></property><property name="text"><string>AUTOS</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_15"><property name="geometry"><rect><x>160</x><y>187</y><width>57</width><height>16</height></rect></property><property name="text"><string>CLIENTES</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_16"><property name="geometry"><rect><x>274</x><y>99</y><width>50</width><height>16</height></rect></property><property name="text"><string>TABLAS</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_17"><property name="geometry"><rect><x>276</x><y>201</y><width>89</width><height>16</height></rect></property><property name="text"><string>HERRAMIENTAS</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_18"><property name="geometry"><rect><x>187</x><y>17</y><width>53</width><height>16</height></rect></property><property name="text"><string>USUARIO</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,128);</string></property></widget>
+<widget class="QFrame" name="linea"><property name="geometry"><rect><x>20</x><y>78</y><width>399</width><height>2</height></rect></property><property name="styleSheet"><string>background:rgb(255,255,255);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_2"><property name="geometry"><rect><x>20</x><y>82</y><width>399</width><height>2</height></rect></property><property name="styleSheet"><string>background:black;border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_3"><property name="geometry"><rect><x>19</x><y>78</y><width>2</width><height>6</height></rect></property><property name="styleSheet"><string>background:rgb(255,255,255);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_4"><property name="geometry"><rect><x>417</x><y>78</y><width>2</width><height>6</height></rect></property><property name="styleSheet"><string>background:black;border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_5"><property name="geometry"><rect><x>18</x><y>307</y><width>399</width><height>2</height></rect></property><property name="styleSheet"><string>background:rgb(255,255,255);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_6"><property name="geometry"><rect><x>18</x><y>312</y><width>399</width><height>2</height></rect></property><property name="styleSheet"><string>background:black;border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_7"><property name="geometry"><rect><x>17</x><y>307</y><width>2</width><height>6</height></rect></property><property name="styleSheet"><string>background:rgb(255,255,255);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_8"><property name="geometry"><rect><x>415</x><y>307</y><width>2</width><height>6</height></rect></property><property name="styleSheet"><string>background:black;border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLineEdit" name="usuario"><property name="geometry"><rect><x>247</x><y>17</y><width>77</width><height>18</height></rect></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>M.USUARIO</string></property></widget>
+<widget class="QLineEdit" name="clave"><property name="geometry"><rect><x>246</x><y>35</y><width>77</width><height>18</height></rect></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,128);background:rgb(0,0,128);border:1px solid gray;</string></property><property name="echoMode"><enum>QLineEdit::Password</enum></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>M.CLAVE</string></property></widget>
+<widget class="QLineEdit" name="nusuario"><property name="geometry"><rect><x>246</x><y>54</y><width>159</width><height>18</height></rect></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>M.NUSUARIO</string></property></widget>
+<widget class="QCheckBox" name="uo_alt_1"><property name="geometry"><rect><x>35</x><y>121</y><width>54</width><height>18</height></rect></property><property name="text"><string>Alta</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Alta</string></property><property name="var" stdset="0"><string>M.UO_ALT</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uo_mod_1"><property name="geometry"><rect><x>35</x><y>138</y><width>79</width><height>18</height></rect></property><property name="text"><string>Modifica</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Modifica</string></property><property name="var" stdset="0"><string>M.UO_MOD</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uo_bor_1"><property name="geometry"><rect><x>35</x><y>156</y><width>63</width><height>18</height></rect></property><property name="text"><string>Borra</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Borra</string></property><property name="var" stdset="0"><string>M.UO_bor</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uo_rep_1"><property name="geometry"><rect><x>35</x><y>184</y><width>93</width><height>18</height></rect></property><property name="text"><string>Repuestos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Repuestos</string></property><property name="var" stdset="0"><string>M.UO_rep</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QRadioButton" name="uo_rec_1"><property name="geometry"><rect><x>49</x><y>199</y><width>64</width><height>18</height></rect></property><property name="text"><string>costos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN costos;venta;ambos</string></property><property name="var" stdset="0"><string>M.uo_rec</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="grupo" stdset="0"><string>uo_rec</string></property></widget>
+<widget class="QRadioButton" name="uo_rec_2"><property name="geometry"><rect><x>49</x><y>215</y><width>64</width><height>18</height></rect></property><property name="text"><string>venta</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN costos;venta;ambos</string></property><property name="var" stdset="0"><string>M.uo_rec</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="grupo" stdset="0"><string>uo_rec</string></property></widget>
+<widget class="QRadioButton" name="uo_rec_3"><property name="geometry"><rect><x>49</x><y>231</y><width>64</width><height>18</height></rect></property><property name="text"><string>ambos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN costos;venta;ambos</string></property><property name="var" stdset="0"><string>M.uo_rec</string></property><property name="opcion" stdset="0"><string>3</string></property><property name="grupo" stdset="0"><string>uo_rec</string></property></widget>
+<widget class="QCheckBox" name="ua_alt_1"><property name="geometry"><rect><x>162</x><y>120</y><width>54</width><height>18</height></rect></property><property name="text"><string>Alta</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Alta</string></property><property name="var" stdset="0"><string>M.UA_ALT</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="ua_mod_1"><property name="geometry"><rect><x>162</x><y>137</y><width>79</width><height>18</height></rect></property><property name="text"><string>Modifica</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Modifica</string></property><property name="var" stdset="0"><string>M.UA_MOD</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="ua_bor_1"><property name="geometry"><rect><x>162</x><y>154</y><width>63</width><height>18</height></rect></property><property name="text"><string>Borra</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Borra</string></property><property name="var" stdset="0"><string>M.UA_bor</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uc_alt_1"><property name="geometry"><rect><x>161</x><y>206</y><width>54</width><height>18</height></rect></property><property name="text"><string>Alta</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Alta</string></property><property name="var" stdset="0"><string>M.UC_ALT</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uc_mod_1"><property name="geometry"><rect><x>161</x><y>225</y><width>79</width><height>18</height></rect></property><property name="text"><string>Modifica</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Modifica</string></property><property name="var" stdset="0"><string>M.UC_MOD</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uc_bor_1"><property name="geometry"><rect><x>161</x><y>241</y><width>63</width><height>18</height></rect></property><property name="text"><string>Borra</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Borra</string></property><property name="var" stdset="0"><string>M.UC_bor</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="ut_mar_1"><property name="geometry"><rect><x>279</x><y>120</y><width>73</width><height>18</height></rect></property><property name="text"><string>Marcas</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Marcas</string></property><property name="var" stdset="0"><string>M.Ut_mar</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="ut_mod_1"><property name="geometry"><rect><x>279</x><y>137</y><width>81</width><height>18</height></rect></property><property name="text"><string>Modelos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Modelos</string></property><property name="var" stdset="0"><string>M.Ut_mod</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="ut_dep_1"><property name="geometry"><rect><x>279</x><y>154</y><width>118</width><height>18</height></rect></property><property name="text"><string>Departamentos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Departamentos</string></property><property name="var" stdset="0"><string>M.Ut_dep</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="ut_loc_1"><property name="geometry"><rect><x>279</x><y>174</y><width>99</width><height>18</height></rect></property><property name="text"><string>Localidades</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Localidades</string></property><property name="var" stdset="0"><string>M.Ut_loc</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uh_per_1"><property name="geometry"><rect><x>279</x><y>218</y><width>87</width><height>18</height></rect></property><property name="text"><string>Permisos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Permisos</string></property><property name="var" stdset="0"><string>M.Uh_per</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QRadioButton" name="uh_p_1"><property name="geometry"><rect><x>296</x><y>235</y><width>117</width><height>18</height></rect></property><property name="text"><string>solo cambia clave</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN solo cambia clave;acceso total</string></property><property name="var" stdset="0"><string>M.uh_p</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="grupo" stdset="0"><string>uh_p</string></property></widget>
+<widget class="QRadioButton" name="uh_p_2"><property name="geometry"><rect><x>296</x><y>251</y><width>117</width><height>18</height></rect></property><property name="text"><string>acceso total</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN solo cambia clave;acceso total</string></property><property name="var" stdset="0"><string>M.uh_p</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="grupo" stdset="0"><string>uh_p</string></property></widget>
+<widget class="QCheckBox" name="uh_arch_1"><property name="geometry"><rect><x>278</x><y>276</y><width>127</width><height>18</height></rect></property><property name="text"><string>Arreglo Archivos</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Arreglo Archivos</string></property><property name="when" stdset="0"><string>Xusu='SUPERVISOR'  or Xusu='THENET'</string></property><property name="var" stdset="0"><string>M.Uh_arch</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>82</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>&lt;&lt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="main_2"><property name="geometry"><rect><x>120</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>&lt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+<widget class="QPushButton" name="main_3"><property name="geometry"><rect><x>159</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>alta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>3</string></property></widget>
+<widget class="QPushButton" name="main_4"><property name="geometry"><rect><x>198</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>modif</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>4</string></property></widget>
+<widget class="QPushButton" name="main_5"><property name="geometry"><rect><x>237</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>borra</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>5</string></property></widget>
+<widget class="QPushButton" name="main_6"><property name="geometry"><rect><x>276</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>&gt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>6</string></property></widget>
+<widget class="QPushButton" name="main_7"><property name="geometry"><rect><x>315</x><y>318</y><width>37</width><height>22</height></rect></property><property name="text"><string>&gt;&gt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;;&lt;;alta;modif;borra;&gt;;&gt;&gt;</string></property><property name="valid" stdset="0"><string>do case
+    case m.main=1
+           go top
+            scatter memvar memo
+            show gets
+    case m.main=2
+            if bof()
+               wait window 'inicio'
+            else
+               skip -1
+               scatter memvar memo 
+               show gets
+            endif
+            _curobj=1
+    case m.main=3
+            isadding=.t.
+            scatter memvar </string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>7</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>358</x><y>319</y><width>46</width><height>21</height></rect></property><property name="text"><string>salida</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>true</italic></font></property><property name="picture" stdset="0"><string>@*HT salida</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QCheckBox" name="uo_his_1"><property name="geometry"><rect><x>35</x><y>253</y><width>75</width><height>18</height></rect></property><property name="text"><string>Historia</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>@*C Historia</string></property><property name="var" stdset="0"><string>M.Uo_his</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QRadioButton" name="uo_his_1_2"><property name="geometry"><rect><x>48</x><y>267</y><width>117</width><height>18</height></rect></property><property name="text"><string>solo cambia clave</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN solo cambia clave;acceso total</string></property><property name="var" stdset="0"><string>M.uo_his</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="grupo" stdset="0"><string>uo_his</string></property></widget>
+<widget class="QRadioButton" name="uo_his_2"><property name="geometry"><rect><x>48</x><y>283</y><width>117</width><height>18</height></rect></property><property name="text"><string>acceso total</string></property><property name="font"><font><family>Arial</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(128,0,0);</string></property><property name="picture" stdset="0"><string>@*RVN solo cambia clave;acceso total</string></property><property name="var" stdset="0"><string>M.uo_his</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="grupo" stdset="0"><string>uo_his</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

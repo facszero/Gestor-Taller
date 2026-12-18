@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>contar</class>
+ <widget class="QWidget" name="contar">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>554</width><height>96</height></rect></property>
+  <property name="minimumSize"><size><width>554</width><height>96</height></size></property>
+  <property name="maximumSize"><size><width>554</width><height>96</height></size></property>
+  <property name="windowTitle"><string>CONTAR</string></property>
+  <property name="styleSheet"><string>QWidget#contar { background: rgb(255,0,0); }</string></property>
+  <widget class="QFrame" name="linea"><property name="geometry"><rect><x>31</x><y>19</y><width>3</width><height>57</height></rect></property><property name="styleSheet"><string>background:rgb(192,192,192);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_2"><property name="geometry"><rect><x>31</x><y>19</y><width>492</width><height>2</height></rect></property><property name="styleSheet"><string>background:rgb(192,192,192);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_3"><property name="geometry"><rect><x>33</x><y>73</y><width>490</width><height>3</height></rect></property><property name="styleSheet"><string>background:rgb(128,0,0);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_4"><property name="geometry"><rect><x>521</x><y>19</y><width>3</width><height>57</height></rect></property><property name="styleSheet"><string>background:rgb(128,0,0);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>41</x><y>21</y><width>55</width><height>15</height></rect></property><property name="text"><string>deposito</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="linea_5"><property name="geometry"><rect><x>337</x><y>19</y><width>3</width><height>57</height></rect></property><property name="styleSheet"><string>background:rgb(192,192,192);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_6"><property name="geometry"><rect><x>331</x><y>19</y><width>5</width><height>57</height></rect></property><property name="styleSheet"><string>background:rgb(128,0,0);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="linea_7"><property name="geometry"><rect><x>333</x><y>10</y><width>5</width><height>72</height></rect></property><property name="styleSheet"><string>background:rgb(255,0,0);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLineEdit" name="xdepo"><property name="geometry"><rect><x>44</x><y>41</y><width>40</width><height>28</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxx</string></property><property name="valid" stdset="0"><string>xdepo=str(val(xdepo),3)</string></property><property name="var" stdset="0"><string>xdepo</string></property></widget>
+<widget class="QLineEdit" name="xcodigo"><property name="geometry"><rect><x>95</x><y>35</y><width>227</width><height>33</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>18</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! xxxxxxxxxxxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if !empty(m.xcodigo)
+   sele articulo 
+   seek(m.xcodigo)
+   if !found()
+      wait windows 'NO EXISTE'
+   else
+   sele lino
+   append blank
+   replace ar_codigo   with xcodigo
+   replace de_codigo  with xdepo
+   replace ls_cant       with 1
+   skip 0
+   endif
+   xcodigo=space(20)
+  _curobj=3
+endif</string></property><property name="when" stdset="0"><string>m.xcodigo=space(20)</string></property><property name="var" stdset="0"><string>m.xcodigo</string></property></widget>
+<widget class="QPushButton" name="xlista_1"><property name="geometry"><rect><x>341</x><y>29</y><width>42</width><height>42</height></rect></property><property name="icon"><iconset><normaloff>recursos/imprimo.bmp</normaloff></iconset></property><property name="iconSize"><size><width>38</width><height>38</height></size></property><property name="picture" stdset="0"><string>@*BHN IMPRIMO.BMP;MONITOR.BMP</string></property><property name="valid" stdset="0"><string>sele lino
+set order to ar_codigo
+set rela to ar_codigo into articulo
+go top
+replace all ls_nom_art with articulo.ar_nombre
+replace all locacion with  substr(articulo.ar_descrip,1,10)
+SET ORDER TO DELOCART
+GO TOP
+do case
+   case xlista=1
+        report form klista noconsole to printer
+   case xlista=2
+        report form klista preview
+endcase</string></property><property name="var" stdset="0"><string>xlista</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>imprimo.bmp</string></property></widget>
+<widget class="QPushButton" name="xlista_2"><property name="geometry"><rect><x>387</x><y>29</y><width>42</width><height>42</height></rect></property><property name="icon"><iconset><normaloff>recursos/monitor.bmp</normaloff></iconset></property><property name="iconSize"><size><width>38</width><height>38</height></size></property><property name="picture" stdset="0"><string>@*BHN IMPRIMO.BMP;MONITOR.BMP</string></property><property name="valid" stdset="0"><string>sele lino
+set order to ar_codigo
+set rela to ar_codigo into articulo
+go top
+replace all ls_nom_art with articulo.ar_nombre
+replace all locacion with  substr(articulo.ar_descrip,1,10)
+SET ORDER TO DELOCART
+GO TOP
+do case
+   case xlista=1
+        report form klista noconsole to printer
+   case xlista=2
+        report form klista preview
+endcase</string></property><property name="var" stdset="0"><string>xlista</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>monitor.bmp</string></property></widget>
+<widget class="QPushButton" name="borra_1"><property name="geometry"><rect><x>431</x><y>29</y><width>41</width><height>42</height></rect></property><property name="icon"><iconset><normaloff>recursos/borra.bmp</normaloff></iconset></property><property name="iconSize"><size><width>37</width><height>38</height></size></property><property name="picture" stdset="0"><string>@*BHN BORRA.BMP</string></property><property name="valid" stdset="0"><string>sele lino
+use lino exclusive
+zap
+pack</string></property><property name="var" stdset="0"><string>m.borra</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>borra.bmp</string></property></widget>
+<widget class="QPushButton" name="salida_1"><property name="geometry"><rect><x>475</x><y>29</y><width>39</width><height>42</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete.bmp</normaloff></iconset></property><property name="iconSize"><size><width>35</width><height>38</height></size></property><property name="picture" stdset="0"><string>@*BHT DELETE.BMP</string></property><property name="var" stdset="0"><string>m.salida</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>delete.bmp</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

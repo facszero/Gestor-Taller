@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cual</class>
+ <widget class="QWidget" name="cual">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>306</width><height>165</height></rect></property>
+  <property name="minimumSize"><size><width>306</width><height>165</height></size></property>
+  <property name="maximumSize"><size><width>306</width><height>165</height></size></property>
+  <property name="windowTitle"><string>CUAL</string></property>
+  <property name="styleSheet"><string>QWidget#cual { background: rgb(192,192,192); }</string></property>
+  <widget class="QLineEdit" name="xm"><property name="geometry"><rect><x>86</x><y>65</y><width>19</width><height>28</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>14</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K 99</string></property><property name="var" stdset="0"><string>xm</string></property></widget>
+<widget class="QLineEdit" name="xa"><property name="geometry"><rect><x>170</x><y>65</y><width>80</width><height>28</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>14</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K 9999</string></property><property name="var" stdset="0"><string>xa</string></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>34</x><y>65</y><width>42</width><height>26</height></rect></property><property name="text"><string>mes</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>14</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>130</x><y>65</y><width>38</width><height>26</height></rect></property><property name="text"><string>año</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>14</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>24</x><y>59</y><width>266</width><height>49</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid black;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>48</x><y>120</y><width>27</width><height>22</height></rect></property><property name="text"><string>ok</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT ok</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

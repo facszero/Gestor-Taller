@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>cambio</class>
+ <widget class="QWidget" name="cambio">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>212</width><height>86</height></rect></property>
+  <property name="minimumSize"><size><width>212</width><height>86</height></size></property>
+  <property name="maximumSize"><size><width>212</width><height>86</height></size></property>
+  <property name="windowTitle"><string>CAMBIO</string></property>
+  <property name="styleSheet"><string>QWidget#cambio { background: rgb(0,0,128); }</string></property>
+  <widget class="QLineEdit" name="xxmat"><property name="geometry"><rect><x>36</x><y>22</y><width>116</width><height>24</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(255,255,255);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K! XXXXXXXXXX</string></property><property name="var" stdset="0"><string>xxmat</string></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>23</x><y>2</y><width>147</width><height>15</height></rect></property><property name="text"><string>DIGITE NUEVA MATRICULA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>35</x><y>49</y><width>52</width><height>22</height></rect></property><property name="text"><string>OK</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT OK</string></property><property name="valid" stdset="0"><string>IF XXMAT&lt;&gt;M.AUMAT
+SELE AUTOS
+xlugar=recno()
+yymat=space(10)
+yymat=aumat
+locate for aumat=xxmat
+IF !FOUND()
+    GOTO XLUGAR
+
+    replace aumat1 with aumat
+    m.aumat1=yymat
+
+    replace aumat   with xxmat
+    m.aumat=xxmat
+
+    skip 0
+    sele ordenes
+     go top
+    replace all trmat with xxmat for trmat=yymat
+    sele autos
+    skip+1
+    skip -1
+ELSE
+    wait window 'YA E</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>98</x><y>49</y><width>57</width><height>22</height></rect></property><property name="text"><string>SALIDA</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SALIDA</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

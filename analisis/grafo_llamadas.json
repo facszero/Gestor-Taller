@@ -1,0 +1,2856 @@
+{
+ "recep.spr": {
+  "calls": [
+   "autos",
+   "clientes",
+   "listado.spr",
+   "ordenes",
+   "par.spr",
+   "tablas.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "a_clie.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "desglose.prg": {
+  "calls": [
+   "abre",
+   "abre_f",
+   "medio4.spr"
+  ],
+  "reports": [
+   "desglose"
+  ],
+  "uses": []
+ },
+ "o_auto.prg": {
+  "calls": [
+   "f_auto"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "cambio.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "tabla.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "j:\\fpw\\recep\\datos\\clientes",
+   "tabla"
+  ]
+ },
+ "ajusta.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "j:\\fpw\\recep\\datos\\autos",
+   "j:\\fpw\\recep\\datos\\ordenes"
+  ]
+ },
+ "busca_f.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "j:\\amadeus\\casey6\\cabsdeud",
+   "ss"
+  ]
+ },
+ "hr_extrs.prg": {
+  "calls": [
+   "medio0.spr"
+  ],
+  "reports": [
+   "hr_extrs"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "f_dep.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "klave_a.prg": {
+  "calls": [
+   "ka_hist",
+   "ka_histo"
+  ],
+  "reports": [],
+  "uses": [
+   "alltrim"
+  ]
+ },
+ "es_anual.prg": {
+  "calls": [
+   "abre",
+   "es_anual.spr"
+  ],
+  "reports": [
+   "es_anuad",
+   "es_anual"
+  ],
+  "uses": []
+ },
+ "leer.prg": {
+  "calls": [
+   "lee.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "ka_hist.prg": {
+  "calls": [],
+  "reports": [
+   "hist"
+  ],
+  "uses": [
+   "histo"
+  ]
+ },
+ "coments.prg": {
+  "calls": [
+   "abre",
+   "coments.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "deptos.spr": {
+  "calls": [
+   "btn_val",
+   "f_dep",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "klave.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "b_marcas.prg": {
+  "calls": [
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "rec_com.spr": {
+  "calls": [
+   "autos",
+   "clientes",
+   "listado.spr",
+   "orde_com",
+   "par.spr",
+   "tablas.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "f_matvie.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "endif",
+   "f:\\dunis\\datos\\cbiomat"
+  ]
+ },
+ "codifica.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "f_auto.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "b_dep.prg": {
+  "calls": [
+   "f_dep",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "cl01mod.spr": {
+  "calls": [
+   "l_modelo"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "autos.prg": {
+  "calls": [
+   "abre",
+   "autos.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "imp_fig.prg": {
+  "calls": [
+   "abre",
+   "abre_f",
+   "cierra_f"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "exit"
+  ]
+ },
+ "werror.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "repite.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "xx"
+  ]
+ },
+ "seguros.spr": {
+  "calls": [
+   "autos",
+   "clientes",
+   "listado.spr",
+   "ordenes",
+   "tablas.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "ultimo.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "f_sniest.prg": {
+  "calls": [
+   "busca1.spr",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "abre_c.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "&facre",
+   "&farti",
+   "&fcabs",
+   "&fclas",
+   "&fclie",
+   "&fcomp",
+   "&fjera",
+   "&flins",
+   "param",
+   "stocks"
+  ]
+ },
+ "depto.spr": {
+  "calls": [
+   "f_dep",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "param.spr": {
+  "calls": [
+   "btn_val",
+   "pdialog",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "entradae.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "orden_jj"
+  ],
+  "uses": []
+ },
+ "tblocal.spr": {
+  "calls": [
+   "btn_val",
+   "f_loc",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "medio0_o.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cbiommat.prg": {
+  "calls": [
+   "cbiomat.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "salcli.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "salcli",
+   "salclih"
+  ],
+  "uses": []
+ },
+ "xx.prg": {
+  "calls": [
+   "apertura"
+  ],
+  "reports": [],
+  "uses": [
+   "xx"
+  ]
+ },
+ "stocks.prg": {
+  "calls": [
+   "abre",
+   "zierre.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "set"
+  ]
+ },
+ "entsal2.prg": {
+  "calls": [
+   "abre",
+   "es_medio.spr"
+  ],
+  "reports": [
+   "entsal",
+   "entsalt",
+   "es_desgl",
+   "es_histo",
+   "esresum2"
+  ],
+  "uses": []
+ },
+ "ordenes.prg": {
+  "calls": [
+   "abre",
+   "ordenes.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "enlace_1.prg": {
+  "calls": [
+   "abre_fo",
+   "cierra_fo"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "reclamos.spr": {
+  "calls": [
+   "f_marca",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "marcas"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "v_reclam.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio0_s.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "clave1.prg": {
+  "calls": [
+   "clave.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "alltrim",
+   "param"
+  ]
+ },
+ "nclave.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "repuesto.prg": {
+  "calls": [
+   "add_lino",
+   "del_lino",
+   "rec_lino"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "lins",
+   "sele"
+  ]
+ },
+ "lee.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "klave.prg": {
+  "calls": [
+   "klave.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "prepa_4.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "r_autos.prg": {
+  "calls": [
+   "abre",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "r_client.prg": {
+  "calls": [
+   "abre"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "d_chasis.prg": {
+  "calls": [
+   "f_clie",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "detalle.prg": {
+  "calls": [
+   "abre_f",
+   "cierra_f"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "alta_cab.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "lcoments.prg": {
+  "calls": [
+   "abre",
+   "medio9.spr"
+  ],
+  "reports": [
+   "lcomentr",
+   "lcoments"
+  ],
+  "uses": []
+ },
+ "casey.spr": {
+  "calls": [
+   "abre",
+   "abre_1",
+   "arranca",
+   "central.spr",
+   "param.spr",
+   "stocks"
+  ],
+  "reports": [],
+  "uses": [
+   "param"
+  ]
+ },
+ "minimo.prg": {
+  "calls": [
+   "abre",
+   "abre_1",
+   "abre_3",
+   "medio1.spr"
+  ],
+  "reports": [
+   "minimo"
+  ],
+  "uses": [
+   "listado"
+  ]
+ },
+ "fsin.prg": {
+  "calls": [
+   "busca1.spr",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "f_loc.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "fig_imp.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio10.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "b_acre.prg": {
+  "calls": [
+   "f_acre"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "au_medio.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "genscrnx.prg": {
+  "calls": [
+   "actthrm",
+   "cleanup",
+   "deactthrmo",
+   "delaybar",
+   "errorhnd",
+   "esc_check",
+   "packscx",
+   "restoreenv",
+   "restoreset",
+   "updthrm"
+  ],
+  "reports": [],
+  "uses": [
+   "else",
+   "endif",
+   "if",
+   "in",
+   "release",
+   "select"
+  ]
+ },
+ "cobross.prg": {
+  "calls": [
+   "add_cb",
+   "del_cb",
+   "rec_cb"
+  ],
+  "reports": [],
+  "uses": [
+   "f:\\dunis\\datos\\cobros",
+   "sele"
+  ]
+ },
+ "hr_ordep.prg": {
+  "calls": [
+   "medio0_o.spr"
+  ],
+  "reports": [
+   "hr_ordep"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "mecanica.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "a_xcia.prg": {
+  "calls": [
+   "abre",
+   "medio10.spr"
+  ],
+  "reports": [
+   "a_xcia"
+  ],
+  "uses": []
+ },
+ "actu.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "stick2.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "hr_cias.prg": {
+  "calls": [
+   "medio0_s.spr"
+  ],
+  "reports": [
+   "hr_cias"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "azar.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "xx"
+  ]
+ },
+ "ttau.prg": {
+  "calls": [
+   "autos.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "autos",
+   "marcas",
+   "tbautos"
+  ]
+ },
+ "asc.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio11.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "genmenu.prg": {
+  "calls": [
+   "acttherm",
+   "addkey",
+   "addmark",
+   "addmessage",
+   "addskipfor",
+   "build",
+   "builddisable",
+   "cleanup",
+   "commentblock",
+   "deactthermo",
+   "defbars",
+   "definemenu",
+   "definepopups",
+   "defmenupads",
+   "defonbar",
+   "defonpad",
+   "errlog",
+   "errorhandler",
+   "errshow",
+   "eschandler",
+   "genfuncheader",
+   "geninsertcode",
+   "genproccall",
+   "genprocedures",
+   "gensetupcleanup",
+   "gensnippname",
+   "globaldefaults",
+   "header",
+   "onselection",
+   "openerrfile",
+   "refreshprefs",
+   "setup",
+   "updtherm",
+   "writecode"
+  ],
+  "reports": [],
+  "uses": [
+   "endif",
+   "if"
+  ]
+ },
+ "central.prg": {
+  "calls": [
+   "abre",
+   "casey.spr",
+   "stocks"
+  ],
+  "reports": [],
+  "uses": [
+   "&facre",
+   "&fartc",
+   "&farti",
+   "&fcaba",
+   "&fcabs",
+   "&fclas",
+   "&fclie",
+   "&fcomp",
+   "&fivas",
+   "&fjera",
+   "&flins",
+   "&fprec",
+   "&fprov",
+   "&fvcla",
+   "lino",
+   "lins",
+   "meses",
+   "param",
+   "sele",
+   "stocks"
+  ]
+ },
+ "hr_order.prg": {
+  "calls": [
+   "medio0_o.spr"
+  ],
+  "reports": [
+   "hr_order"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "f_matnue.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "endif",
+   "f:\\dunis\\datos\\cbiomat"
+  ]
+ },
+ "altas.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "valores.prg": {
+  "calls": [
+   "abre",
+   "medio11.spr"
+  ],
+  "reports": [
+   "reppte"
+  ],
+  "uses": [
+   "&flino"
+  ]
+ },
+ "hr_int.prg": {
+  "calls": [
+   "medio0_s.spr"
+  ],
+  "reports": [
+   "hr_int"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "climod.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "entradad.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "orden_jj"
+  ],
+  "uses": []
+ },
+ "errhand.prg": {
+  "calls": [
+   "werror1.spr",
+   "werror2.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "local.spr": {
+  "calls": [
+   "b_dep",
+   "f_loc",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "tblocal"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "aqui.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "xanio.prg": {
+  "calls": [
+   "abre",
+   "xa_anual.spr"
+  ],
+  "reports": [
+   "es_anuad",
+   "es_anual"
+  ],
+  "uses": []
+ },
+ "xciapin.prg": {
+  "calls": [
+   "abre",
+   "medio4c.spr"
+  ],
+  "reports": [
+   "xciapin"
+  ],
+  "uses": []
+ },
+ "es_medio.spr": {
+  "calls": [
+   "abre"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "cl01marc.spr": {
+  "calls": [
+   "l_modelo"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "b_chasis.prg": {
+  "calls": [
+   "f_chasis",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "medio0x.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio12.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio20.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "seguros.prg": {
+  "calls": [
+   "clave",
+   "errhand",
+   "param.spr",
+   "seguros.spr",
+   "siste1.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "&facrr",
+   "&fauto",
+   "&fcaba",
+   "&fcabs",
+   "&fcias",
+   "&fclie",
+   "&fclsa",
+   "&fclsc",
+   "&fcomp",
+   "&fcomt",
+   "&fdept",
+   "&ffacr",
+   "&flino",
+   "&flite",
+   "&floca",
+   "&fmarc",
+   "&fodat",
+   "&forde",
+   "&fprov",
+   "&frece",
+   "&ftbau",
+   "&fusu",
+   "f:\\dunis\\datos\\movim",
+   "f:\\dunis\\datos\\ordenes",
+   "param",
+   "return",
+   "sele"
+  ]
+ },
+ "repu3.prg": {
+  "calls": [
+   "add_lino",
+   "del_lino",
+   "rec_lino"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "lins",
+   "sele"
+  ]
+ },
+ "tbautos.spr": {
+  "calls": [
+   "b_marcas",
+   "btn_val",
+   "f_modelo",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "tbautos"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "operador.prg": {
+  "calls": [
+   "abre",
+   "operador.spr"
+  ],
+  "reports": [
+   "opera1",
+   "opera2"
+  ],
+  "uses": []
+ },
+ "cl01mod.prg": {
+  "calls": [
+   "abre",
+   "cl01mod.spr"
+  ],
+  "reports": [
+   "cli01a",
+   "cli01c"
+  ],
+  "uses": []
+ },
+ "clientes.spr": {
+  "calls": [
+   "b_clie",
+   "b_loc",
+   "campana",
+   "coment9",
+   "fcliente",
+   "lcliente",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "clientes"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "entradag.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "orden_rr"
+  ],
+  "uses": []
+ },
+ "calls.spr": {
+  "calls": [
+   "btn_val",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "medio4.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "lreclamo.prg": {
+  "calls": [
+   "abre",
+   "medio6.spr"
+  ],
+  "reports": [
+   "lrecla1",
+   "lrecla2",
+   "lrecla3"
+  ],
+  "uses": [
+   "&flino"
+  ]
+ },
+ "c2.spr": {
+  "calls": [
+   "agrega2",
+   "alta2",
+   "campana",
+   "cuestion.spr",
+   "stick2",
+   "trae_lin"
+  ],
+  "reports": [],
+  "uses": [
+   "endif",
+   "lins"
+  ]
+ },
+ "b_reclam.prg": {
+  "calls": [
+   "busca1.spr",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "altas.prg": {
+  "calls": [
+   "alta1",
+   "altas.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "msalpre.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cobros.prg": {
+  "calls": [
+   "add_cb",
+   "del_cb",
+   "rec_cb"
+  ],
+  "reports": [],
+  "uses": [
+   "f:\\dunis\\datos\\cobros",
+   "sele"
+  ]
+ },
+ "c1.spr": {
+  "calls": [
+   "agrega",
+   "alta1",
+   "campana",
+   "cuestion.spr",
+   "stick",
+   "trae_lin"
+  ],
+  "reports": [],
+  "uses": [
+   "endif",
+   "lins"
+  ]
+ },
+ "tablas.spr": {
+  "calls": [
+   "abre",
+   "depto.spr",
+   "local.spr",
+   "marcas.spr",
+   "modelos.spr",
+   "param.spr",
+   "recepcio.spr",
+   "reclamos.spr",
+   "servicio.spr",
+   "tareas.spr",
+   "usuario"
+  ],
+  "reports": [],
+  "uses": [
+   "param"
+  ]
+ },
+ "tareas_4.prg": {
+  "calls": [
+   "abre",
+   "add_lint",
+   "del_lint",
+   "f_orden",
+   "rec_lint",
+   "v_tarea"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "on"
+  ]
+ },
+ "gg.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medioc_s.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "entregas.prg": {
+  "calls": [
+   "abre",
+   "medio4.spr"
+  ],
+  "reports": [
+   "entregas"
+  ],
+  "uses": []
+ },
+ "medio0_c.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "agrega2.prg": {
+  "calls": [
+   "campane"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "reordena.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "c:\\recep\\datos\\autos",
+   "c:\\recep\\datos\\clientes",
+   "c:\\recep\\datos\\deptos",
+   "c:\\recep\\datos\\marcas",
+   "c:\\recep\\datos\\ordenes",
+   "c:\\recep\\datos\\tbautos",
+   "c:\\recep\\datos\\tblocal"
+  ]
+ },
+ "cl01mar.prg": {
+  "calls": [
+   "abre",
+   "cl01marc.spr"
+  ],
+  "reports": [
+   "cli01a",
+   "cli01c"
+  ],
+  "uses": []
+ },
+ "situ.prg": {
+  "calls": [
+   "abre",
+   "medio0.spr"
+  ],
+  "reports": [
+   "situacio"
+  ],
+  "uses": []
+ },
+ "ff.prg": {
+  "calls": [
+   "prueba.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "prueba"
+  ]
+ },
+ "central.spr": {
+  "calls": [
+   "abre_1",
+   "abre_2",
+   "actu",
+   "addrel",
+   "btn_val",
+   "c1.spr",
+   "c2.spr",
+   "campana",
+   "casdel",
+   "contar.spr",
+   "conteo",
+   "initarrays",
+   "loc_dlog",
+   "minimo",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "medio14.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cheque.spr": {
+  "calls": [],
+  "reports": [
+   "cheque"
+  ],
+  "uses": [
+   "j:\\amadeus\\casey5\\cabsdeud",
+   "j:\\amadeus\\casey5\\checodeu"
+  ]
+ },
+ "add.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "pepe.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "aa",
+   "bb",
+   "j:\\amadeus\\tcambio",
+   "j:\\casey\\datos\\ordenes"
+  ]
+ },
+ "v_tarea.prg": {
+  "calls": [
+   "busca.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "medio3.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "xciaya2.prg": {
+  "calls": [
+   "abre",
+   "medio4c.spr"
+  ],
+  "reports": [
+   "xciaya2"
+  ],
+  "uses": []
+ },
+ "campa.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cuestion.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "vtas.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "f:\\amadeus\\casey3\\linstock"
+  ]
+ },
+ "medio4c.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "fondo.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "usuario.prg": {
+  "calls": [
+   "abre",
+   "usuario.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "clientes.prg": {
+  "calls": [
+   "abre",
+   "clientes.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "segurot.prg": {
+  "calls": [
+   "abre",
+   "mediot_s.spr"
+  ],
+  "reports": [
+   "segurot"
+  ],
+  "uses": []
+ },
+ "reclamo.prg": {
+  "calls": [
+   "abre",
+   "add_linr",
+   "del_linr",
+   "f_orden",
+   "rec_linr",
+   "v_reclam"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "on"
+  ]
+ },
+ "vcab.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "f:\\amadeus\\casey3\\cabsacre",
+   "f:\\amadeus\\casey3\\cabsdeud",
+   "f:\\amadeus\\casey3\\numeradr"
+  ]
+ },
+ "histo.prg": {
+  "calls": [
+   "b_clie",
+   "hist",
+   "ka_hist",
+   "ventana.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "alltrim",
+   "ventana"
+  ]
+ },
+ "werror1.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "xxhistoria.prg": {
+  "calls": [
+   "ventana.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "ventana"
+  ]
+ },
+ "hr_orden.prg": {
+  "calls": [
+   "medio0_o.spr"
+  ],
+  "reports": [
+   "hr_orden"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "l_modelo.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "nclave.prg": {
+  "calls": [
+   "nclave.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "alltrim",
+   "param"
+  ]
+ },
+ "medio0_p.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "vista.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "f:\\amadeus\\casey3\\articulo",
+   "f:\\amadeus\\casey3\\linstock"
+  ]
+ },
+ "b_modelo.prg": {
+  "calls": [
+   "f_modelo"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "clave.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "anual.prg": {
+  "calls": [
+   "abre",
+   "venta_03.spr"
+  ],
+  "reports": [
+   "ventacl1",
+   "ventacl2",
+   "ventacl3",
+   "ventacl4",
+   "ventacl5",
+   "ventacl6",
+   "ventacl7",
+   "ventacl8"
+  ],
+  "uses": [
+   "j:\\amadeus\\tcambio"
+  ]
+ },
+ "etiqar.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "salcli2.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "salcli2",
+   "salclih2"
+  ],
+  "uses": []
+ },
+ "medio4cc.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "campana.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "tareas_1.prg": {
+  "calls": [
+   "abre",
+   "add_lint",
+   "del_lint",
+   "f_orden",
+   "rec_lint",
+   "v_tarea"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "on"
+  ]
+ },
+ "ascci.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cklave.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "busca1.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio2.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "f_marca.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "modelos.spr": {
+  "calls": [
+   "f_modelo",
+   "loc_dlog",
+   "m_marca",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "modelos"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "importa.prg": {
+  "calls": [
+   "importa.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "&icamino1",
+   "&icamino2",
+   "&icamino3",
+   "ordenes"
+  ]
+ },
+ "repu_com.prg": {
+  "calls": [
+   "add_lino",
+   "del_lino",
+   "rec_lino"
+  ],
+  "reports": [],
+  "uses": [
+   "lins",
+   "sele"
+  ]
+ },
+ "char.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "f_orden.prg": {
+  "calls": [
+   "busca1.spr",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "es_anual.spr": {
+  "calls": [
+   "abre"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "par.spr": {
+  "calls": [
+   "nclave",
+   "param.spr",
+   "usuario"
+  ],
+  "reports": [],
+  "uses": [
+   "param"
+  ]
+ },
+ "tareas_2.prg": {
+  "calls": [
+   "abre",
+   "add_lint",
+   "del_lint",
+   "f_orden",
+   "rec_lint",
+   "v_tarea"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "on"
+  ]
+ },
+ "mediot_s.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "hr_bse.prg": {
+  "calls": [
+   "medio0_s.spr"
+  ],
+  "reports": [
+   "hr_bse"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "alta2.prg": {
+  "calls": [
+   "campana"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "hyst.prg": {
+  "calls": [],
+  "reports": [
+   "historya"
+  ],
+  "uses": []
+ },
+ "cbiomat.spr": {
+  "calls": [
+   "f_matnue",
+   "f_matvie"
+  ],
+  "reports": [],
+  "uses": [
+   "f:\\dunis\\datos\\cbiomat",
+   "show"
+  ]
+ },
+ "recepcio.spr": {
+  "calls": [
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "p_reptos.prg": {
+  "calls": [
+   "abre",
+   "medio0_p.spr"
+  ],
+  "reports": [
+   "p_repto1",
+   "p_repto2",
+   "p_repto3"
+  ],
+  "uses": [
+   "&flino"
+  ]
+ },
+ "kl.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "autos",
+   "clientes",
+   "marcas",
+   "ordenes",
+   "tbautos",
+   "tblocal"
+  ]
+ },
+ "ausencia.prg": {
+  "calls": [
+   "abre",
+   "medio3.spr"
+  ],
+  "reports": [
+   "ausencia"
+  ],
+  "uses": []
+ },
+ "arreglo.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "j:\\amadeus\\casey5\\linstock"
+  ]
+ },
+ "b_clie.prg": {
+  "calls": [
+   "f_clie"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "recep.prg": {
+  "calls": [
+   "abre",
+   "clave",
+   "errhand",
+   "espejo_f",
+   "recep.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "&facre",
+   "&facrr",
+   "&fauto",
+   "&fcaba",
+   "&fcabs",
+   "&fclie",
+   "&fcomp",
+   "&fcomt",
+   "&fdept",
+   "&ffacr",
+   "&flino",
+   "&flite",
+   "&floca",
+   "&fmarc",
+   "&fodat",
+   "&forde",
+   "&fprov",
+   "&frece",
+   "&ftbau",
+   "&fusu",
+   "f:\\dunis\\datos\\movim",
+   "f:\\dunis\\datos\\ordenes",
+   "param",
+   "return",
+   "sele"
+  ]
+ },
+ "freppte.prg": {
+  "calls": [
+   "abre",
+   "medio4.spr"
+  ],
+  "reports": [
+   "freppte"
+  ],
+  "uses": []
+ },
+ "cual.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "stick.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "werror2.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "apertura.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "&fauto",
+   "&fcias",
+   "&fclie",
+   "&fcomp",
+   "&fcomt",
+   "&fdept",
+   "&floca",
+   "&fmarc",
+   "&fodat",
+   "&forde",
+   "&frece",
+   "&ftbau",
+   "&fusu",
+   "param"
+  ]
+ },
+ "salicli.prg": {
+  "calls": [
+   "abre",
+   "medio4.spr"
+  ],
+  "reports": [
+   "entradas"
+  ],
+  "uses": []
+ },
+ "cia_anua.prg": {
+  "calls": [
+   "abre",
+   "es_anual.spr"
+  ],
+  "reports": [
+   "es_anuad",
+   "es_anual"
+  ],
+  "uses": []
+ },
+ "clave.prg": {
+  "calls": [
+   "clave.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "alltrim",
+   "param"
+  ]
+ },
+ "rep.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "f:\\amadeus\\casey3\\articulo"
+  ]
+ },
+ "prueba.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "j:\\fpw\\recep\\datos\\clientes"
+  ]
+ },
+ "marcas.spr": {
+  "calls": [
+   "f_marca",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "marcas"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "lrptos.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "rptos_d",
+   "rptos_r"
+  ],
+  "uses": [
+   "&flino"
+  ]
+ },
+ "repu2.prg": {
+  "calls": [
+   "add_lino",
+   "del_lino",
+   "rec_lino"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "lins",
+   "sele"
+  ]
+ },
+ "medio4h.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cuenta.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "f_modelo.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "agrega.prg": {
+  "calls": [
+   "campane"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "medio1.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "contar.spr": {
+  "calls": [],
+  "reports": [
+   "klista"
+  ],
+  "uses": [
+   "lino"
+  ]
+ },
+ "respaldo.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "cheque.prg": {
+  "calls": [
+   "cheque.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "siste1.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "b_loc.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "enlace_2.prg": {
+  "calls": [
+   "campana"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "medio6.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "ordenes.spr": {
+  "calls": [
+   "b_acre",
+   "campana",
+   "cbiomat",
+   "cobross",
+   "enlace_1",
+   "f_orden",
+   "fsin",
+   "hr_bse",
+   "hr_cias",
+   "hr_cons",
+   "hr_extrs",
+   "hr_int",
+   "hr_orden",
+   "hr_ordep",
+   "hr_order",
+   "loc_dlog",
+   "o_auto",
+   "orden_h.spr",
+   "orden_re.spr",
+   "orden_s.spr",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "repu2.prg",
+   "repuesto.prg",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "f_acre.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "rreclamo.prg": {
+  "calls": [
+   "abre",
+   "medio6.spr"
+  ],
+  "reports": [
+   "rrecla1",
+   "rrecla2",
+   "rrecla3"
+  ],
+  "uses": []
+ },
+ "reppte.prg": {
+  "calls": [
+   "abre",
+   "medio0_c.spr"
+  ],
+  "reports": [
+   "reppte"
+  ],
+  "uses": [
+   "&flino"
+  ]
+ },
+ "descto.prg": {
+  "calls": [
+   "cual.spr"
+  ],
+  "reports": [
+   "descto2"
+  ],
+  "uses": [
+   "descto2",
+   "j:\\amadeus\\casey5\\cabsdeud",
+   "j:\\amadeus\\casey5\\clientes",
+   "j:\\amadeus\\casey5\\linstock"
+  ]
+ },
+ "salpre.prg": {
+  "calls": [
+   "abre",
+   "msalpre.spr"
+  ],
+  "reports": [
+   "salpre"
+  ],
+  "uses": []
+ },
+ "importa.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "orden_re.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "saliendo.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "orde_com.spr": {
+  "calls": [
+   "campana",
+   "enlace_1",
+   "f_orden",
+   "loc_dlog",
+   "o_auto",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "repu_com.prg",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "medio9.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "servicio.spr": {
+  "calls": [
+   "abre",
+   "f_marca",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "marcas"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "respaldo.prg": {
+  "calls": [
+   "respaldo.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "ordent.prg": {
+  "calls": [
+   "abre",
+   "medio0.spr"
+  ],
+  "reports": [
+   "ordent"
+  ],
+  "uses": []
+ },
+ "operador.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "autos.spr": {
+  "calls": [
+   "a_clie",
+   "abre",
+   "b_auto",
+   "b_chasis",
+   "b_modelo",
+   "cambio.spr",
+   "campana",
+   "clientes",
+   "coments",
+   "f_auto",
+   "klave_a",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "r_autos",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "autos"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "historya.prg": {
+  "calls": [
+   "ventana.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "&fvent"
+  ]
+ },
+ "b_auto.prg": {
+  "calls": [
+   "f_auto",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "situacio.prg": {
+  "calls": [
+   "abre",
+   "medio0.spr",
+   "wnumera"
+  ],
+  "reports": [
+   "situacio"
+  ],
+  "uses": []
+ },
+ "lcobro.prg": {
+  "calls": [
+   "abre",
+   "medio0x.spr"
+  ],
+  "reports": [
+   "lcobro"
+  ],
+  "uses": []
+ },
+ "or_lista.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio5.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "salidas.prg": {
+  "calls": [
+   "abre",
+   "medio4.spr"
+  ],
+  "reports": [
+   "salidas"
+  ],
+  "uses": []
+ },
+ "listado.spr": {
+  "calls": [
+   "a_xcia",
+   "cl01mar",
+   "cl01mod",
+   "entcli",
+   "entradad",
+   "entradag",
+   "entradas",
+   "entradaz",
+   "entregas",
+   "entsal",
+   "es_anual",
+   "lcobro",
+   "lcoments",
+   "operador",
+   "p_reptos",
+   "rcobro",
+   "reppte",
+   "rreclamo",
+   "salcli",
+   "salpre",
+   "segurot",
+   "situacio",
+   "xaig",
+   "xanio",
+   "xcia",
+   "xciaya",
+   "xciaya2"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "medio0.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "f_chasis.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "xciaya.prg": {
+  "calls": [
+   "abre",
+   "medio4c.spr"
+  ],
+  "reports": [
+   "xciaya"
+  ],
+  "uses": []
+ },
+ "coments.spr": {
+  "calls": [
+   "f_orden",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "m_marca.prg": {
+  "calls": [
+   "f_marca"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "campa1.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "historia.prg": {
+  "calls": [
+   "ventana.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "ventana"
+  ]
+ },
+ "lcliente.prg": {
+  "calls": [
+   "abre",
+   "lcliente.spr"
+  ],
+  "reports": [
+   "cliente1",
+   "cliente2"
+  ],
+  "uses": []
+ },
+ "ka_histo.prg": {
+  "calls": [
+   "ventana.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "ventana"
+  ]
+ },
+ "b_marca.prg": {
+  "calls": [
+   "f_marca",
+   "refresh"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "tareas.spr": {
+  "calls": [
+   "f_marca",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [
+   "marcas",
+   "tareas"
+  ],
+  "uses": [
+   "in"
+  ]
+ },
+ "prueba.prg": {
+  "calls": [
+   "medio4.spr"
+  ],
+  "reports": [
+   "prueba"
+  ],
+  "uses": [
+   "&facre",
+   "&fauto",
+   "&fclie",
+   "&fcomp",
+   "&fcomt",
+   "&fdept",
+   "&floca",
+   "&fmarc",
+   "&fodat",
+   "&forde",
+   "&frece",
+   "&ftbau",
+   "&fusu",
+   "j:\\casey\\datos\\ordenes",
+   "param"
+  ]
+ },
+ "txmo1.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "usuario.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "entsal.prg": {
+  "calls": [
+   "abre",
+   "es_medio.spr"
+  ],
+  "reports": [
+   "entsal",
+   "entsalt",
+   "es_desgl",
+   "es_histo",
+   "es_resum"
+  ],
+  "uses": []
+ },
+ "conteo.prg": {
+  "calls": [
+   "abre",
+   "abre_1",
+   "abre_3",
+   "medio2.spr"
+  ],
+  "reports": [
+   "conteo"
+  ],
+  "uses": [
+   "listado"
+  ]
+ },
+ "asclist.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "alta1.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "j:\\amadeus\\casey5\\cabsacre",
+   "j:\\amadeus\\casey5\\cabsdeud",
+   "j:\\amadeus\\casey5\\facredeu"
+  ]
+ },
+ "fcliente.prg": {
+  "calls": [
+   "abre"
+  ],
+  "reports": [
+   "fcliente"
+  ],
+  "uses": []
+ },
+ "hr_cons.prg": {
+  "calls": [
+   "medioc_s.spr"
+  ],
+  "reports": [
+   "hr_cons"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "zierre.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "tareas_3.prg": {
+  "calls": [
+   "abre",
+   "add_lint",
+   "del_lint",
+   "f_orden",
+   "rec_lint",
+   "v_tarea"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "on"
+  ]
+ },
+ "calls.prg": {
+  "calls": [
+   "calls.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "j:\\casey\\datos\\coments"
+  ]
+ },
+ "b_rec.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "lcliente.spr": {
+  "calls": [
+   "abre"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "orden_s.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "ventana.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "ausencib.prg": {
+  "calls": [
+   "abre",
+   "au_medio.spr"
+  ],
+  "reports": [
+   "ausencia"
+  ],
+  "uses": []
+ },
+ "f_clie.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "nuevo.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "f:\\amadeus\\casey3\\linstock"
+  ]
+ },
+ "xcia.prg": {
+  "calls": [
+   "abre",
+   "medio4c.spr"
+  ],
+  "reports": [
+   "xcia"
+  ],
+  "uses": []
+ },
+ "busqueda.prg": {
+  "calls": [],
+  "reports": [],
+  "uses": [
+   "prueba"
+  ]
+ },
+ "repu_rec.prg": {
+  "calls": [
+   "add_lino",
+   "del_lino",
+   "rec_lino"
+  ],
+  "reports": [],
+  "uses": [
+   "lins",
+   "sele"
+  ]
+ },
+ "rcobro.prg": {
+  "calls": [
+   "abre",
+   "medio12.spr"
+  ],
+  "reports": [
+   "rcobro"
+  ],
+  "uses": [
+   "f:\\dunis\\datos\\cobros"
+  ]
+ },
+ "txmo2.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "xa_anual.spr": {
+  "calls": [
+   "abre"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "situacir.prg": {
+  "calls": [
+   "abre",
+   "medio0.spr"
+  ],
+  "reports": [
+   "situacir"
+  ],
+  "uses": []
+ },
+ "ausencic.prg": {
+  "calls": [
+   "abre",
+   "au_medio.spr"
+  ],
+  "reports": [
+   "ausencic"
+  ],
+  "uses": []
+ },
+ "coment9.prg": {
+  "calls": [
+   "abre",
+   "coment9.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "entradaz.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "orden_rr"
+  ],
+  "uses": []
+ },
+ "cbiomat.prg": {
+  "calls": [
+   "cbiomat.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "sele"
+  ]
+ },
+ "entcli.prg": {
+  "calls": [
+   "abre",
+   "medio4.spr"
+  ],
+  "reports": [
+   "entcli"
+  ],
+  "uses": []
+ },
+ "coment9.spr": {
+  "calls": [
+   "f_orden",
+   "loc_dlog",
+   "pdialog",
+   "printrec",
+   "refresh",
+   "wizerrorhandler"
+  ],
+  "reports": [],
+  "uses": [
+   "in"
+  ]
+ },
+ "repu1.prg": {
+  "calls": [
+   "add_lino",
+   "del_lino",
+   "rec_lino"
+  ],
+  "reports": [],
+  "uses": [
+   "&flino",
+   "lins",
+   "sele"
+  ]
+ },
+ "entradas.prg": {
+  "calls": [
+   "abre",
+   "medio4h.spr"
+  ],
+  "reports": [
+   "orden_d",
+   "orden_r"
+  ],
+  "uses": []
+ },
+ "orden_h.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "xaig.prg": {
+  "calls": [
+   "abre",
+   "medio20.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "genxtab.prg": {
+  "calls": [
+   "acttherm",
+   "alert",
+   "apperror",
+   "bailout",
+   "deactthermo",
+   "esc_proc",
+   "updtherm"
+  ],
+  "reports": [],
+  "uses": [
+   "endif"
+  ]
+ },
+ "orde_com.prg": {
+  "calls": [
+   "abre",
+   "orde_com.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "f_ciaseg.prg": {
+  "calls": [
+   "busca1.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "xmodelo.prg": {
+  "calls": [
+   "abre",
+   "xmodelo.spr"
+  ],
+  "reports": [],
+  "uses": []
+ },
+ "hist.prg": {
+  "calls": [],
+  "reports": [
+   "hist"
+  ],
+  "uses": [
+   "histo"
+  ]
+ },
+ "rec_com.prg": {
+  "calls": [
+   "abre",
+   "klave.spr",
+   "rec_com.spr"
+  ],
+  "reports": [],
+  "uses": [
+   "&fauto",
+   "&fcaba",
+   "&fcabs",
+   "&fclie",
+   "&fdept",
+   "&ffacr",
+   "&fklav",
+   "&flino",
+   "&flite",
+   "&floca",
+   "&fmarc",
+   "&fmovi",
+   "&forde",
+   "&frece",
+   "&fsecc",
+   "&ftbau",
+   "f:\\dunis\\datos\\movim",
+   "f:\\dunis\\datos\\ordenes",
+   "param",
+   "return",
+   "sele"
+  ]
+ },
+ "archivo.prg": {
+  "calls": [],
+  "reports": [
+   "archivo"
+  ],
+  "uses": [
+   "j:\\casey\\datos\\cia_seg",
+   "j:\\casey\\datos\\ordenes"
+  ]
+ },
+ "txmo4.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "medio7.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ },
+ "hr_orde1.prg": {
+  "calls": [
+   "medio0_o.spr"
+  ],
+  "reports": [
+   "hr_orde1",
+   "hr_orde2",
+   "hr_orde3"
+  ],
+  "uses": [
+   "&flino",
+   "sele"
+  ]
+ },
+ "busca.spr": {
+  "calls": [],
+  "reports": [],
+  "uses": []
+ }
+}

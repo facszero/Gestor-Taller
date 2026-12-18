@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>depur</class>
+ <widget class="QWidget" name="depur">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>237</width><height>220</height></rect></property>
+  <property name="minimumSize"><size><width>237</width><height>220</height></size></property>
+  <property name="maximumSize"><size><width>237</width><height>220</height></size></property>
+  <property name="windowTitle"><string>DEPUR</string></property>
+  <property name="styleSheet"><string>QWidget#depur { background: rgb(192,192,192); }</string></property>
+  <widget class="QFrame" name="caja"><property name="geometry"><rect><x>3</x><y>0</y><width>229</width><height>216</height></rect></property><property name="styleSheet"><string>background:rgb(0,0,128);border:1px solid black;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLineEdit" name="_alignment"><property name="geometry"><rect><x>38</x><y>24</y><width>22</width><height>30</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>_alignment</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

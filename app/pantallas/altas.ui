@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>altas</class>
+ <widget class="QWidget" name="altas">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>327</width><height>89</height></rect></property>
+  <property name="minimumSize"><size><width>327</width><height>89</height></size></property>
+  <property name="maximumSize"><size><width>327</width><height>89</height></size></property>
+  <property name="windowTitle"><string>ALTAS</string></property>
+  <property name="styleSheet"><string>QWidget#altas { background: rgb(128,0,128); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>18</x><y>14</y><width>286</width><height>15</height></rect></property><property name="text"><string>DESEA DAR DE ALTA LA ORDEN EN FIGARO??</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,255);</string></property></widget>
+<widget class="QPushButton" name="zalta_1"><property name="geometry"><rect><x>26</x><y>37</y><width>127</width><height>22</height></rect></property><property name="text"><string>SI da de alta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SI da de alta;NO da de alta</string></property><property name="var" stdset="0"><string>M.ZALTA</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="zalta_2"><property name="geometry"><rect><x>157</x><y>37</y><width>127</width><height>22</height></rect></property><property name="text"><string>NO da de alta</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SI da de alta;NO da de alta</string></property><property name="var" stdset="0"><string>M.ZALTA</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

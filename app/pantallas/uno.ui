@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>uno</class>
+ <widget class="QWidget" name="uno">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>494</width><height>288</height></rect></property>
+  <property name="minimumSize"><size><width>494</width><height>288</height></size></property>
+  <property name="maximumSize"><size><width>494</width><height>288</height></size></property>
+  <property name="windowTitle"><string>UNO</string></property>
+  <property name="styleSheet"><string>QWidget#uno { background: rgb(0,0,255); }</string></property>
+  
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

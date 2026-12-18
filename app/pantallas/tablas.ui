@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>tablas</class>
+ <widget class="QWidget" name="tablas">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>317</width><height>246</height></rect></property>
+  <property name="minimumSize"><size><width>317</width><height>246</height></size></property>
+  <property name="maximumSize"><size><width>317</width><height>246</height></size></property>
+  <property name="windowTitle"><string>TABLAS</string></property>
+  <property name="styleSheet"><string>QWidget#tablas { background: rgb(0,0,128); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>115</x><y>8</y><width>81</width><height>25</height></rect></property><property name="text"><string>TABLAS</string></property><property name="font"><font><family>Times New Roman</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,0);</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>113</x><y>6</y><width>81</width><height>25</height></rect></property><property name="text"><string>TABLAS</string></property><property name="font"><font><family>Times New Roman</family><pointsize>14</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QPushButton" name="tabla_1"><property name="geometry"><rect><x>26</x><y>36</y><width>123</width><height>22</height></rect></property><property name="text"><string>DEPARTAMENTOS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN DEPARTAMENTOS;LOCALIDADES;MARCAS AUTOS;MODELOS AUTOS;RECEPCIONISTAS</string></property><property name="valid" stdset="0"><string>DO CASE
+
+     CASE M.TABLA=1
+         if xut_dep
+         do abre
+         sele DEPTOS
+         set order to cod2
+         DO DEPTO.SPR
+         CLOSE ALL
+         else
+           wait window 'No tiene permisos para ingresar aqui'
+         endif
+
+     CASE M.TABLA=2
+         if xut_loc
+         do abre
+         sele tblocal
+         set order to cod1
+         DO local.SPR
+      </string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="tabla_2"><property name="geometry"><rect><x>26</x><y>60</y><width>123</width><height>22</height></rect></property><property name="text"><string>LOCALIDADES</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN DEPARTAMENTOS;LOCALIDADES;MARCAS AUTOS;MODELOS AUTOS;RECEPCIONISTAS</string></property><property name="valid" stdset="0"><string>DO CASE
+
+     CASE M.TABLA=1
+         if xut_dep
+         do abre
+         sele DEPTOS
+         set order to cod2
+         DO DEPTO.SPR
+         CLOSE ALL
+         else
+           wait window 'No tiene permisos para ingresar aqui'
+         endif
+
+     CASE M.TABLA=2
+         if xut_loc
+         do abre
+         sele tblocal
+         set order to cod1
+         DO local.SPR
+      </string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+<widget class="QPushButton" name="tabla_3"><property name="geometry"><rect><x>26</x><y>84</y><width>123</width><height>22</height></rect></property><property name="text"><string>MARCAS AUTOS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN DEPARTAMENTOS;LOCALIDADES;MARCAS AUTOS;MODELOS AUTOS;RECEPCIONISTAS</string></property><property name="valid" stdset="0"><string>DO CASE
+
+     CASE M.TABLA=1
+         if xut_dep
+         do abre
+         sele DEPTOS
+         set order to cod2
+         DO DEPTO.SPR
+         CLOSE ALL
+         else
+           wait window 'No tiene permisos para ingresar aqui'
+         endif
+
+     CASE M.TABLA=2
+         if xut_loc
+         do abre
+         sele tblocal
+         set order to cod1
+         DO local.SPR
+      </string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>3</string></property></widget>
+<widget class="QPushButton" name="tabla_4"><property name="geometry"><rect><x>26</x><y>108</y><width>123</width><height>22</height></rect></property><property name="text"><string>MODELOS AUTOS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN DEPARTAMENTOS;LOCALIDADES;MARCAS AUTOS;MODELOS AUTOS;RECEPCIONISTAS</string></property><property name="valid" stdset="0"><string>DO CASE
+
+     CASE M.TABLA=1
+         if xut_dep
+         do abre
+         sele DEPTOS
+         set order to cod2
+         DO DEPTO.SPR
+         CLOSE ALL
+         else
+           wait window 'No tiene permisos para ingresar aqui'
+         endif
+
+     CASE M.TABLA=2
+         if xut_loc
+         do abre
+         sele tblocal
+         set order to cod1
+         DO local.SPR
+      </string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>4</string></property></widget>
+<widget class="QPushButton" name="tabla_5"><property name="geometry"><rect><x>26</x><y>132</y><width>123</width><height>22</height></rect></property><property name="text"><string>RECEPCIONISTAS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN DEPARTAMENTOS;LOCALIDADES;MARCAS AUTOS;MODELOS AUTOS;RECEPCIONISTAS</string></property><property name="valid" stdset="0"><string>DO CASE
+
+     CASE M.TABLA=1
+         if xut_dep
+         do abre
+         sele DEPTOS
+         set order to cod2
+         DO DEPTO.SPR
+         CLOSE ALL
+         else
+           wait window 'No tiene permisos para ingresar aqui'
+         endif
+
+     CASE M.TABLA=2
+         if xut_loc
+         do abre
+         sele tblocal
+         set order to cod1
+         DO local.SPR
+      </string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>5</string></property></widget>
+<widget class="QPushButton" name="tabla_1_2"><property name="geometry"><rect><x>92</x><y>204</y><width>121</width><height>22</height></rect></property><property name="text"><string>SALIDA A MENU </string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HT SALIDA A MENU </string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>16</x><y>32</y><width>282</width><height>163</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(192,192,192);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QPushButton" name="tabla_1_3"><property name="geometry"><rect><x>161</x><y>36</y><width>123</width><height>22</height></rect></property><property name="text"><string>RECLAMOS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN RECLAMOS;TAREAS;SERVICIOS</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.TABLA=1
+        do abre
+        sele odato
+        set filter to lo_tipo=7
+        go top
+        do reclamos.spr
+     CASE M.TABLA=2
+        do abre
+        sele odato
+        set filter to lo_tipo=6
+        go top
+        do TAREAS.spr
+     CASE M.TABLA=3
+         do servicio.spr
+
+ENDCASE</string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="tabla_2_2"><property name="geometry"><rect><x>161</x><y>60</y><width>123</width><height>22</height></rect></property><property name="text"><string>TAREAS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN RECLAMOS;TAREAS;SERVICIOS</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.TABLA=1
+        do abre
+        sele odato
+        set filter to lo_tipo=7
+        go top
+        do reclamos.spr
+     CASE M.TABLA=2
+        do abre
+        sele odato
+        set filter to lo_tipo=6
+        go top
+        do TAREAS.spr
+     CASE M.TABLA=3
+         do servicio.spr
+
+ENDCASE</string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+<widget class="QPushButton" name="tabla_3_2"><property name="geometry"><rect><x>161</x><y>84</y><width>123</width><height>22</height></rect></property><property name="text"><string>SERVICIOS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN RECLAMOS;TAREAS;SERVICIOS</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.TABLA=1
+        do abre
+        sele odato
+        set filter to lo_tipo=7
+        go top
+        do reclamos.spr
+     CASE M.TABLA=2
+        do abre
+        sele odato
+        set filter to lo_tipo=6
+        go top
+        do TAREAS.spr
+     CASE M.TABLA=3
+         do servicio.spr
+
+ENDCASE</string></property><property name="var" stdset="0"><string>M.TABLA</string></property><property name="opcion" stdset="0"><string>3</string></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>161</x><y>162</y><width>121</width><height>22</height></rect></property><property name="text"><string>Parametros Grales.</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN Parametros Grales.</string></property><property name="valid" stdset="0"><string>sele 1
+            use param
+            do param.spr
+            close data</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>161</x><y>137</y><width>124</width><height>21</height></rect></property><property name="text"><string>Usuarios</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN Usuarios</string></property><property name="valid" stdset="0"><string>if !xuh_per
+   wait window 'No tiene permisos para ingresar'
+else
+    do usuario
+endif</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="main_1_3"><property name="geometry"><rect><x>161</x><y>111</y><width>124</width><height>21</height></rect></property><property name="text"><string>VALIDAR</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN VALIDAR</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

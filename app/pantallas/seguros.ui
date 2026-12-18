@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>seguros</class>
+ <widget class="QWidget" name="seguros">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>851</width><height>538</height></rect></property>
+  <property name="minimumSize"><size><width>851</width><height>538</height></size></property>
+  <property name="maximumSize"><size><width>851</width><height>538</height></size></property>
+  <property name="windowTitle"><string>SEGUROS</string></property>
+  <property name="styleSheet"><string>QWidget#seguros { background: rgb(255,255,255); }</string></property>
+  <widget class="QLabel" name="img"><property name="geometry"><rect><x>145</x><y>177</y><width>453</width><height>288</height></rect></property><property name="pixmap"><pixmap>recursos/audi2.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>audi2.bmp</string></property></widget>
+<widget class="QFrame" name="linea"><property name="geometry"><rect><x>7</x><y>516</y><width>826</width><height>5</height></rect></property><property name="styleSheet"><string>background:rgb(255,0,0);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QPushButton" name="main_1"><property name="geometry"><rect><x>652</x><y>308</y><width>179</width><height>27</height></rect></property><property name="icon"><iconset><normaloff>recursos/b_autos.bmp</normaloff></iconset></property><property name="iconSize"><size><width>175</width><height>23</height></size></property><property name="picture" stdset="0"><string>@*BVN B_AUTOS.BMP;B_CLIE.BMP;B_ORDEN.BMP;B_LISTA.BMP;B_TABLAS.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.MAIN=1
+     do autos with '       '
+     CASE M.MAIN=2
+     do clientes with 0
+     CASE M.MAIN=3
+     do ordenes
+     CASE M.MAIN=4
+     do listado.spr
+     CASE M.MAIN=5
+     do tablas.spr
+ENDCASE</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>b_autos.bmp</string></property></widget>
+<widget class="QPushButton" name="main_2"><property name="geometry"><rect><x>652</x><y>335</y><width>179</width><height>27</height></rect></property><property name="icon"><iconset><normaloff>recursos/b_clie.bmp</normaloff></iconset></property><property name="iconSize"><size><width>175</width><height>23</height></size></property><property name="picture" stdset="0"><string>@*BVN B_AUTOS.BMP;B_CLIE.BMP;B_ORDEN.BMP;B_LISTA.BMP;B_TABLAS.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.MAIN=1
+     do autos with '       '
+     CASE M.MAIN=2
+     do clientes with 0
+     CASE M.MAIN=3
+     do ordenes
+     CASE M.MAIN=4
+     do listado.spr
+     CASE M.MAIN=5
+     do tablas.spr
+ENDCASE</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>b_clie.bmp</string></property></widget>
+<widget class="QPushButton" name="main_3"><property name="geometry"><rect><x>652</x><y>362</y><width>179</width><height>27</height></rect></property><property name="icon"><iconset><normaloff>recursos/b_orden.bmp</normaloff></iconset></property><property name="iconSize"><size><width>175</width><height>23</height></size></property><property name="picture" stdset="0"><string>@*BVN B_AUTOS.BMP;B_CLIE.BMP;B_ORDEN.BMP;B_LISTA.BMP;B_TABLAS.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.MAIN=1
+     do autos with '       '
+     CASE M.MAIN=2
+     do clientes with 0
+     CASE M.MAIN=3
+     do ordenes
+     CASE M.MAIN=4
+     do listado.spr
+     CASE M.MAIN=5
+     do tablas.spr
+ENDCASE</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>3</string></property><property name="imagen" stdset="0"><string>b_orden.bmp</string></property></widget>
+<widget class="QPushButton" name="main_4"><property name="geometry"><rect><x>652</x><y>389</y><width>179</width><height>27</height></rect></property><property name="icon"><iconset><normaloff>recursos/b_lista.bmp</normaloff></iconset></property><property name="iconSize"><size><width>175</width><height>23</height></size></property><property name="picture" stdset="0"><string>@*BVN B_AUTOS.BMP;B_CLIE.BMP;B_ORDEN.BMP;B_LISTA.BMP;B_TABLAS.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.MAIN=1
+     do autos with '       '
+     CASE M.MAIN=2
+     do clientes with 0
+     CASE M.MAIN=3
+     do ordenes
+     CASE M.MAIN=4
+     do listado.spr
+     CASE M.MAIN=5
+     do tablas.spr
+ENDCASE</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>4</string></property><property name="imagen" stdset="0"><string>b_lista.bmp</string></property></widget>
+<widget class="QPushButton" name="main_5"><property name="geometry"><rect><x>652</x><y>416</y><width>179</width><height>27</height></rect></property><property name="icon"><iconset><normaloff>recursos/b_tablas.bmp</normaloff></iconset></property><property name="iconSize"><size><width>175</width><height>23</height></size></property><property name="picture" stdset="0"><string>@*BVN B_AUTOS.BMP;B_CLIE.BMP;B_ORDEN.BMP;B_LISTA.BMP;B_TABLAS.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+     CASE M.MAIN=1
+     do autos with '       '
+     CASE M.MAIN=2
+     do clientes with 0
+     CASE M.MAIN=3
+     do ordenes
+     CASE M.MAIN=4
+     do listado.spr
+     CASE M.MAIN=5
+     do tablas.spr
+ENDCASE</string></property><property name="var" stdset="0"><string>m.main</string></property><property name="opcion" stdset="0"><string>5</string></property><property name="imagen" stdset="0"><string>b_tablas.bmp</string></property></widget>
+<widget class="QPushButton" name="main_1_2"><property name="geometry"><rect><x>652</x><y>446</y><width>179</width><height>27</height></rect></property><property name="icon"><iconset><normaloff>recursos/b_salida.bmp</normaloff></iconset></property><property name="iconSize"><size><width>175</width><height>23</height></size></property><property name="picture" stdset="0"><string>@*BHT B_SALIDA.BMP</string></property><property name="var" stdset="0"><string>M.MAIN</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>b_salida.bmp</string></property></widget>
+<widget class="QLabel" name="lbl"><property name="geometry"><rect><x>115</x><y>106</y><width>624</width><height>44</height></rect></property><property name="text"><string>SISTEMA DE ORDENES DE TRABAJO</string></property><property name="font"><font><family>Arial</family><pointsize>26</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,0,0);</string></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>205</x><y>2</y><width>410</width><height>116</height></rect></property><property name="text"><string>GESTOR</string></property><property name="font"><font><family>Arial</family><pointsize>72</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,128,0);</string></property></widget>
+<widget class="QFrame" name="linea_2"><property name="geometry"><rect><x>8</x><y>522</y><width>826</width><height>5</height></rect></property><property name="styleSheet"><string>background:rgb(0,128,0);border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

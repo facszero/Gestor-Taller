@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>central</class>
+ <widget class="QWidget" name="central">
+  <property name="geometry"><rect><x>0</x><y>0</y><width>498</width><height>328</height></rect></property>
+  <property name="minimumSize"><size><width>498</width><height>328</height></size></property>
+  <property name="maximumSize"><size><width>498</width><height>328</height></size></property>
+  <property name="windowTitle"><string>"central"</string></property>
+  <property name="styleSheet"><string>QWidget#central { background: rgb(192,192,192); }</string></property>
+  <widget class="QLabel" name="lbl"><property name="geometry"><rect><x>423</x><y>304</y><width>63</width><height>21</height></rect></property><property name="text"><string>CLS MOTORES</string></property><property name="font"><font><family>MS Serif</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,0);</string></property></widget>
+<widget class="QLabel" name="img"><property name="geometry"><rect><x>433</x><y>228</y><width>52</width><height>76</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_2"><property name="geometry"><rect><x>433</x><y>153</y><width>52</width><height>76</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_3"><property name="geometry"><rect><x>433</x><y>76</y><width>52</width><height>76</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QLabel" name="img_4"><property name="geometry"><rect><x>433</x><y>1</y><width>52</width><height>76</height></rect></property><property name="pixmap"><pixmap>recursos/ondast.bmp</pixmap></property><property name="scaledContents"><bool>true</bool></property><property name="styleSheet"><string>background: transparent;</string></property><property name="imagen" stdset="0"><string>ondast.bmp</string></property></widget>
+<widget class="QFrame" name="caja"><property name="geometry"><rect><x>13</x><y>6</y><width>455</width><height>32</height></rect></property><property name="styleSheet"><string>background:rgb(0,128,128);border:1px solid rgb(0,128,128);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="caja_2"><property name="geometry"><rect><x>12</x><y>42</y><width>470</width><height>206</height></rect></property><property name="styleSheet"><string>background:rgb(0,128,128);border:2px solid rgb(0,128,128);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="caja_3"><property name="geometry"><rect><x>403</x><y>252</y><width>47</width><height>46</height></rect></property><property name="styleSheet"><string>background:rgb(255,0,0);border:1px solid black;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QFrame" name="caja_4"><property name="geometry"><rect><x>183</x><y>250</y><width>89</width><height>72</height></rect></property><property name="styleSheet"><string>background:rgb(0,0,128);border:2px solid rgb(0,0,128);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_2"><property name="geometry"><rect><x>31</x><y>120</y><width>43</width><height>15</height></rect></property><property name="text"><string>familia</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_3"><property name="geometry"><rect><x>30</x><y>309</y><width>40</width><height>15</height></rect></property><property name="text"><string>salida
+</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja_5"><property name="geometry"><rect><x>274</x><y>250</y><width>116</width><height>72</height></rect></property><property name="styleSheet"><string>background:rgb(128,128,128);border:2px solid rgb(128,128,128);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_4"><property name="geometry"><rect><x>187</x><y>293</y><width>86</width><height>15</height></rect></property><property name="text"><string>dk.Pass   contar </string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,255,0);</string></property></widget>
+<widget class="QLabel" name="lbl_5"><property name="geometry"><rect><x>421</x><y>303</y><width>63</width><height>21</height></rect></property><property name="text"><string>CLS MOTORES</string></property><property name="font"><font><family>MS Serif</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(255,0,0);</string></property></widget>
+<widget class="QFrame" name="caja_6"><property name="geometry"><rect><x>402</x><y>46</y><width>71</width><height>197</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(255,255,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_6"><property name="geometry"><rect><x>415</x><y>62</y><width>46</width><height>15</height></rect></property><property name="text"><string>central</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_7"><property name="geometry"><rect><x>412</x><y>110</y><width>48</width><height>15</height></rect></property><property name="text"><string>colonia</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_8"><property name="geometry"><rect><x>411</x><y>171</y><width>57</width><height>15</height></rect></property><property name="text"><string>passeggi</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_9"><property name="geometry"><rect><x>414</x><y>201</y><width>40</width><height>15</height></rect></property><property name="text"><string>import</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_10"><property name="geometry"><rect><x>411</x><y>50</y><width>55</width><height>15</height></rect></property><property name="text"><string>STOCKS</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(192,192,192);</string></property></widget>
+<widget class="QLabel" name="lbl_11"><property name="geometry"><rect><x>321</x><y>149</y><width>45</width><height>15</height></rect></property><property name="text"><string>minimo</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja_7"><property name="geometry"><rect><x>301</x><y>147</y><width>82</width><height>42</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(255,255,0);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_12"><property name="geometry"><rect><x>27</x><y>159</y><width>69</width><height>15</height></rect></property><property name="text"><string>precio lista</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_13"><property name="geometry"><rect><x>27</x><y>176</y><width>72</width><height>15</height></rect></property><property name="text"><string>pr.passeggi</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_14"><property name="geometry"><rect><x>28</x><y>197</y><width>67</width><height>15</height></rect></property><property name="text"><string>% max.aut.</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_15"><property name="geometry"><rect><x>28</x><y>138</y><width>76</width><height>15</height></rect></property><property name="text"><string>procedencia</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_16"><property name="geometry"><rect><x>202</x><y>201</y><width>172</width><height>15</height></rect></property><property name="text"><string>mes 1   mes2   mes 3   actual</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="linea"><property name="geometry"><rect><x>190</x><y>214</y><width>193</width><height>2</height></rect></property><property name="styleSheet"><string>background:black;border:none;</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_17"><property name="geometry"><rect><x>82</x><y>310</y><width>48</width><height>15</height></rect></property><property name="text"><string>colonia</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja_8"><property name="geometry"><rect><x>16</x><y>44</y><width>380</width><height>72</height></rect></property><property name="styleSheet"><string>background: transparent;border:1px solid rgb(192,192,192);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_18"><property name="geometry"><rect><x>319</x><y>55</y><width>40</width><height>15</height></rect></property><property name="text"><string>cls motores</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QLabel" name="lbl_19"><property name="geometry"><rect><x>321</x><y>83</y><width>48</width><height>15</height></rect></property><property name="text"><string>colonia</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property></widget>
+<widget class="QFrame" name="caja_9"><property name="geometry"><rect><x>313</x><y>43</y><width>85</width><height>74</height></rect></property><property name="styleSheet"><string>background: transparent;border:2px solid rgb(255,255,255);</string></property><property name="enabled"><bool>false</bool></property></widget>
+<widget class="QLabel" name="lbl_20"><property name="geometry"><rect><x>315</x><y>45</y><width>86</width><height>13</height></rect></property><property name="text"><string>             locacion         </string></property><property name="font"><font><family>Small Fonts</family><pointsize>7</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;color:rgb(0,0,0);</string></property></widget>
+<widget class="QLineEdit" name="ar_kodigo"><property name="geometry"><rect><x>58</x><y>11</y><width>162</width><height>24</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(128,128,128);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxxxxxxxxxxxx</string></property><property name="valid" stdset="0"><string>if !empty(ar_kodigo)
+ar_kodigo=upper(ar_kodigo)
+xlugar=recno()
+seek(alltrim(ar_kodigo))
+if found()
+   do actu
+   _curobj=1
+   do refresh
+  if articulo.ar_min_glb&gt;(depo1+depo2)
+  @ 11.923,46.500 say "aquis.bmp" BITMAP SIZE 2.154,3.667 ;
+	STRETCH 	STYLE "T"
+  else
+  @ 11.923,46.500 say "aqui.bmp" BITMAP SIZE 2.154,3.667 ;
+	STRETCH 	STYLE "T"
+
+endif
+else
+   do campana
+   wait window</string></property><property name="when" stdset="0"><string>ar_kodigo=space(20)</string></property><property name="var" stdset="0"><string>ar_kodigo</string></property></widget>
+<widget class="QLabel" name="say"><property name="geometry"><rect><x>27</x><y>48</y><width>145</width><height>22</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>12</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,0,0);background:rgb(255,255,255);</string></property><property name="picture" stdset="0"><string>XXXXXXXXXXXXXXXXXXXX</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>articulo.ar_codigo</string></property></widget>
+<widget class="QLabel" name="say_2"><property name="geometry"><rect><x>28</x><y>73</y><width>281</width><height>18</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>10</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(0,0,0);background:rgb(255,255,255);</string></property><property name="picture" stdset="0"><string>XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>articulo.ar_nombre</string></property></widget>
+<widget class="QLabel" name="say_3"><property name="geometry"><rect><x>76</x><y>120</y><width>22</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>XXX</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>articulo.jq_codigo1</string></property></widget>
+<widget class="QLabel" name="say_4"><property name="geometry"><rect><x>103</x><y>120</y><width>24</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>XXX</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>articulo.jq_codigo2</string></property></widget>
+<widget class="QLabel" name="say_5"><property name="geometry"><rect><x>130</x><y>120</y><width>21</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>XXX</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>articulo.jq_codigo3</string></property></widget>
+<widget class="QLabel" name="say_6"><property name="geometry"><rect><x>159</x><y>120</y><width>214</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>@A xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</string></property><property name="expr" stdset="0"><string>jerarq.jq_nombre</string></property></widget>
+<widget class="QPlainTextEdit" name="war_descrip"><property name="geometry"><rect><x>322</x><y>70</y><width>69</width><height>13</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxx</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="var" stdset="0"><string>war_descrip</string></property></widget>
+<widget class="QPlainTextEdit" name="w2_descrip"><property name="geometry"><rect><x>322</x><y>98</y><width>69</width><height>13</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K xxxxxxxxxx</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="var" stdset="0"><string>w2_descrip</string></property></widget>
+<widget class="QPlainTextEdit" name="articulo_ar_observ"><property name="geometry"><rect><x>28</x><y>97</y><width>285</width><height>13</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(192,192,192);background:rgb(0,128,128);border:1px solid gray;</string></property><property name="picture" stdset="0"><string>@K</string></property><property name="var" stdset="0"><string>articulo.ar_observ</string></property></widget>
+<widget class="QLabel" name="say_7"><property name="geometry"><rect><x>99</x><y>175</y><width>58</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>@Z 9999.99</string></property><property name="expr" stdset="0"><string>m.pr_pass</string></property></widget>
+<widget class="QPushButton" name="top_btn_1"><property name="geometry"><rect><x>18</x><y>219</y><width>25</width><height>22</height></rect></property><property name="text"><string>&lt;&lt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;&lt;</string></property><property name="valid" stdset="0"><string>btn_val('TOP')</string></property><property name="mensaje" stdset="0"><string>'Go to first record.'</string></property><property name="var" stdset="0"><string>m.top_btn</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="prev_btn_1"><property name="geometry"><rect><x>46</x><y>219</y><width>24</width><height>22</height></rect></property><property name="text"><string>&lt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &lt;</string></property><property name="valid" stdset="0"><string>btn_val('PREV')</string></property><property name="mensaje" stdset="0"><string>'Go to previous record.'</string></property><property name="var" stdset="0"><string>m.prev_btn</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="next_btn_1"><property name="geometry"><rect><x>124</x><y>219</y><width>25</width><height>22</height></rect></property><property name="text"><string>&gt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &gt;</string></property><property name="valid" stdset="0"><string>btn_val('NEXT')</string></property><property name="mensaje" stdset="0"><string>'Go to next record.'</string></property><property name="var" stdset="0"><string>m.next_btn</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="end_btn_1"><property name="geometry"><rect><x>151</x><y>219</y><width>27</width><height>22</height></rect></property><property name="text"><string>&gt;&gt;</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN &gt;&gt;</string></property><property name="valid" stdset="0"><string>btn_val('END')</string></property><property name="mensaje" stdset="0"><string>'Go to last record.'</string></property><property name="var" stdset="0"><string>m.end_btn</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="loc_btn_1"><property name="geometry"><rect><x>73</x><y>219</y><width>46</width><height>22</height></rect></property><property name="text"><string>&amp;Lista</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*HN \&lt;Lista</string></property><property name="valid" stdset="0"><string>btn_val('LOCATE')</string></property><property name="mensaje" stdset="0"><string>'Lista registros.'</string></property><property name="var" stdset="0"><string>m.loc_btn</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="compr_1"><property name="geometry"><rect><x>19</x><y>276</y><width>58</width><height>32</height></rect></property><property name="icon"><iconset><normaloff>recursos/salidas.bmp</normaloff></iconset></property><property name="iconSize"><size><width>54</width><height>28</height></size></property><property name="picture" stdset="0"><string>@*BHN SALIDAS.BMP;STOCK.BMP</string></property><property name="valid" stdset="0"><string>if file('c:\windows\Win386h.dll')
+
+DO CASE
+CASE M.COMPR=1
+xlugar=recno()
+do abre_2
+do c1.spr
+do abre_1
+show gets
+goto xlugar
+
+CASE M.COMPR=2
+
+xlugar=recno()
+do abre_2
+do c2.spr
+do abre_1
+show gets
+goto xlugar
+
+
+ENDCASE
+
+endif
+_CUROBJ=1</string></property><property name="var" stdset="0"><string>m.compr</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>salidas.bmp</string></property></widget>
+<widget class="QPushButton" name="compr_2"><property name="geometry"><rect><x>78</x><y>276</y><width>58</width><height>32</height></rect></property><property name="icon"><iconset><normaloff>recursos/stock.bmp</normaloff></iconset></property><property name="iconSize"><size><width>54</width><height>28</height></size></property><property name="picture" stdset="0"><string>@*BHN SALIDAS.BMP;STOCK.BMP</string></property><property name="valid" stdset="0"><string>if file('c:\windows\Win386h.dll')
+
+DO CASE
+CASE M.COMPR=1
+xlugar=recno()
+do abre_2
+do c1.spr
+do abre_1
+show gets
+goto xlugar
+
+CASE M.COMPR=2
+
+xlugar=recno()
+do abre_2
+do c2.spr
+do abre_1
+show gets
+goto xlugar
+
+
+ENDCASE
+
+endif
+_CUROBJ=1</string></property><property name="var" stdset="0"><string>m.compr</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>stock.bmp</string></property></widget>
+<widget class="QPushButton" name="stock_1"><property name="geometry"><rect><x>189</x><y>261</y><width>31</width><height>32</height></rect></property><property name="icon"><iconset><normaloff>recursos/dk.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>28</height></size></property><property name="picture" stdset="0"><string>@*BHN DK.BMP;BARRA.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+CASE M.STOCK=1
+
+CASE M.STOCK=2
+IF FILE('c:\windows\Win386h.dll')
+xlugar=recno()
+do contar.spr
+sele articulo
+goto xlugar
+show gets
+ENDIF
+
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.stock</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>dk.bmp</string></property></widget>
+<widget class="QPushButton" name="stock_2"><property name="geometry"><rect><x>229</x><y>261</y><width>31</width><height>32</height></rect></property><property name="icon"><iconset><normaloff>recursos/barra.bmp</normaloff></iconset></property><property name="iconSize"><size><width>27</width><height>28</height></size></property><property name="picture" stdset="0"><string>@*BHN DK.BMP;BARRA.BMP</string></property><property name="valid" stdset="0"><string>DO CASE
+
+CASE M.STOCK=1
+
+CASE M.STOCK=2
+IF FILE('c:\windows\Win386h.dll')
+xlugar=recno()
+do contar.spr
+sele articulo
+goto xlugar
+show gets
+ENDIF
+
+
+ENDCASE</string></property><property name="var" stdset="0"><string>m.stock</string></property><property name="opcion" stdset="0"><string>2</string></property><property name="imagen" stdset="0"><string>barra.bmp</string></property></widget>
+<widget class="QPushButton" name="lista_1"><property name="geometry"><rect><x>280</x><y>254</y><width>103</width><height>19</height></rect></property><property name="text"><string>minimos</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN minimos;conteo</string></property><property name="valid" stdset="0"><string>IF FILE('c:\windows\Win386x.dll')
+do case
+     case m.lista=1
+          xlugar=recno()
+          do minimo
+          do abre_1
+          show gets
+          goto xlugar
+
+     case m.lista=2
+          xlugar=recno()
+          do conteo
+          do abre_1
+          goto xlugar
+          show gets
+    endcase
+
+ENDIF</string></property><property name="var" stdset="0"><string>m.lista</string></property><property name="opcion" stdset="0"><string>1</string></property></widget>
+<widget class="QPushButton" name="lista_2"><property name="geometry"><rect><x>280</x><y>274</y><width>103</width><height>19</height></rect></property><property name="text"><string>conteo</string></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="picture" stdset="0"><string>@*VN minimos;conteo</string></property><property name="valid" stdset="0"><string>IF FILE('c:\windows\Win386x.dll')
+do case
+     case m.lista=1
+          xlugar=recno()
+          do minimo
+          do abre_1
+          show gets
+          goto xlugar
+
+     case m.lista=2
+          xlugar=recno()
+          do conteo
+          do abre_1
+          goto xlugar
+          show gets
+    endcase
+
+ENDIF</string></property><property name="var" stdset="0"><string>m.lista</string></property><property name="opcion" stdset="0"><string>2</string></property></widget>
+<widget class="QPushButton" name="exit_btn_1"><property name="geometry"><rect><x>412</x><y>261</y><width>30</width><height>28</height></rect></property><property name="icon"><iconset><normaloff>recursos/delete1.bmp</normaloff></iconset></property><property name="iconSize"><size><width>26</width><height>24</height></size></property><property name="picture" stdset="0"><string>@*BHN DELETE1.BMP</string></property><property name="valid" stdset="0"><string>btn_val('EXIT')</string></property><property name="mensaje" stdset="0"><string>'Close screen.'</string></property><property name="var" stdset="0"><string>m.exit_btn</string></property><property name="opcion" stdset="0"><string>1</string></property><property name="imagen" stdset="0"><string>delete1.bmp</string></property></widget>
+<widget class="QLabel" name="say_8"><property name="geometry"><rect><x>411</x><y>79</y><width>51</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>99999.99</string></property><property name="expr" stdset="0"><string>depo1</string></property></widget>
+<widget class="QLabel" name="say_9"><property name="geometry"><rect><x>411</x><y>125</y><width>50</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>99999.99</string></property><property name="expr" stdset="0"><string>depo2</string></property></widget>
+<widget class="QLabel" name="say_10"><property name="geometry"><rect><x>411</x><y>186</y><width>48</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>99999.99</string></property><property name="expr" stdset="0"><string>depo4</string></property></widget>
+<widget class="QLabel" name="say_11"><property name="geometry"><rect><x>411</x><y>218</y><width>51</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>99999.99</string></property><property name="expr" stdset="0"><string>depo5</string></property></widget>
+<widget class="QLabel" name="say_12"><property name="geometry"><rect><x>309</x><y>167</y><width>64</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background: transparent;</string></property><property name="picture" stdset="0"><string>999999</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>ARTICULO.ar_min_glb</string></property></widget>
+<widget class="QLabel" name="say_13"><property name="geometry"><rect><x>108</x><y>136</y><width>181</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>xxxxxxxxxxxxxxxxxxxxx</string></property><property name="expr" stdset="0"><string>proveeds.pr_nombre</string></property></widget>
+<widget class="QLabel" name="say_14"><property name="geometry"><rect><x>99</x><y>158</y><width>58</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>@Z 99999.99</string></property><property name="expr" stdset="0"><string>presbase.pb_precio</string></property></widget>
+<widget class="QLabel" name="say_15"><property name="geometry"><rect><x>198</x><y>221</y><width>37</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>99999</string></property><property name="expr" stdset="0"><string>m.mes10</string></property></widget>
+<widget class="QLabel" name="say_16"><property name="geometry"><rect><x>243</x><y>221</y><width>37</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>99999</string></property><property name="expr" stdset="0"><string>m.mes11</string></property></widget>
+<widget class="QLabel" name="say_17"><property name="geometry"><rect><x>289</x><y>221</y><width>37</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>99999</string></property><property name="expr" stdset="0"><string>m.mes12</string></property></widget>
+<widget class="QLabel" name="say_18"><property name="geometry"><rect><x>336</x><y>221</y><width>37</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>background:rgb(0,128,128);</string></property><property name="picture" stdset="0"><string>99999</string></property><property name="expr" stdset="0"><string>m.mes13</string></property></widget>
+<widget class="QLabel" name="say_19"><property name="geometry"><rect><x>97</x><y>196</y><width>73</width><height>15</height></rect></property><property name="font"><font><family>Microsoft Sans Serif</family><pointsize>8</pointsize><bold>true</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="when" stdset="0"><string>isediting</string></property><property name="expr" stdset="0"><string>iif(m.xmax&lt;0.02,'no tiene',m.xmax)</string></property></widget>
+<widget class="QLabel" name="say_20"><property name="geometry"><rect><x>165</x><y>160</y><width>78</width><height>13</height></rect></property><property name="font"><font><family>Small Fonts</family><pointsize>7</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="expr" stdset="0"><string>iif(year(presbase.pb_fecha)=1900,' ',presbase.pb_fecha)</string></property></widget>
+<widget class="QLabel" name="say_21"><property name="geometry"><rect><x>165</x><y>176</y><width>79</width><height>13</height></rect></property><property name="font"><font><family>Small Fonts</family><pointsize>7</pointsize><bold>false</bold><italic>false</italic></font></property><property name="styleSheet"><string>color:rgb(255,255,255);background:rgb(0,128,128);</string></property><property name="expr" stdset="0"><string>iif(year(fpr_pass)=1900,'   ',fpr_pass)</string></property></widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
